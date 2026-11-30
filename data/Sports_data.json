@@ -1,153 +1,35 @@
 {
   "name": "AryanStreams Master Sports Feed",
   "owner": "AryanStreams Global",
-  "last_update_time": "2:28:02 AM 30/11/2026",
-  "total_matches": 92,
-  "live_match": 22,
+  "last_update_time": "12:08:37 PM 30/11/2026",
+  "total_matches": 119,
+  "live_match": 8,
   "matches": [
     {
-      "event_name": "NFL RedZone LIVE",
-      "Category": "American football",
+      "event_name": "SPORTS LIVE",
+      "Category": "Other",
       "status": "live",
       "start_time": "",
       "eventInfo": {
-        "eventName": "NFL REDZONE",
-        "teamA": "NFL REDZONE",
-        "teamB": "NFL REDZONE",
-        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "eventName": "SPORTS LIVE",
+        "teamA": "SPORTS LIVE",
+        "teamB": "SPORTS LIVE",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXjkLQo2g5ENJMJlMOF-F_LJH5AhLJ22D3GbNx95sNFA&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXjkLQo2g5ENJMJlMOF-F_LJH5AhLJ22D3GbNx95sNFA&s=10",
         "logo": ""
       },
       "streams": [
         {
-          "channel_name": "RedZone - Week 12",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hv4ahclb09/out/v1/267787ba9cc240e095558a12fe79ec21/cenc.mpd",
-          "kid": "0b5762532721e83e47d59dd05dee2efb",
-          "key": "0c3126b1e1d2c7335b490de5041913d7"
+          "channel_name": "NFL SERVER FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/jvrno3jef2/out/v1/0f66f4d875f04d7d91f6210461dd7b52/cenc.mpd",
+          "kid": "b6e646d15d2ddfcf74c41ef6574b90fc",
+          "key": "5c8bb38d3758dca73ad0ba63d6ba2841"
         },
         {
-          "channel_name": "REDZONE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
-          "kid": "85f340146e46533b39d1415d90746352",
-          "key": "448aafcc613ddfd448f14d9275eda19b"
-        },
-        {
-          "channel_name": "NFL Konferenz - Week 12",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
-          "key": "a883237ef30932b731f71aa59a0805c0"
-        },
-        {
-          "channel_name": "NFL NETWOR FHD",
-          "stream_url": "https://ac-009.live.p7s1video.net/e0e064c8/t_004/ran-nflnetwork-de-hd/cenc-default.mpd",
-          "kid": "b26a662a10074eb0756404c8e90e765a",
-          "key": "76e376bd25f92bed939435d982f92d3f"
-        },
-        {
-          "channel_name": "NFL SERVER+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61428/load-playlist-multi?&.m3u8",
+          "channel_name": "NFL NETWORK HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/54923/load-playlist-multi?&.m3u8",
           "kid": "",
           "key": ""
-        },
-        {
-          "channel_name": "NFL SERVER HD+ 1",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61393/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "NFL SERVER HD+ 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61394/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "NFL SERVER HD+ 3",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61396/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "NFL SERVER HD+ 4",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61397/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.59/hls/GGGGAAA.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "REDZONE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd?",
-          "kid": "f60169a33f5c94aca22d7d93079bbfa1",
-          "key": "888e18968c39f6e3b7fcada59b87e857"
-        },
-        {
-          "channel_name": "NFL REDZONE HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61428/load-playlist",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "Sky Top Event- AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "kid": "368bd4ebe301406897324bc777650411",
-          "key": "69d27c2c2b7de927d67aacc973259901"
-        }
-      ]
-    },
-    {
-      "event_name": "MotorGP",
-      "Category": "Motorsports",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "MotorGP",
-        "teamA": "MotorGP",
-        "teamB": "MotorGP",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP_edH54wS35dUnT7EWMWImcprIRvpU0pFFJ0wArz-gQ&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP_edH54wS35dUnT7EWMWImcprIRvpU0pFFJ0wArz-gQ&s=10",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TNT2UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "kid": "f3df7843080ae743bf865dc5fdf64c68",
-          "key": "567c863bc12eb74788ea74888c042e1b"
-        },
-        {
-          "channel_name": "FANCODE1 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "82dfca238e8c4b430a3269db71965db9",
-          "key": "a00b28caf4ac628e77a553d440c0ddca"
-        },
-        {
-          "channel_name": "SKY SPORT MIX FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
-          "key": "a883237ef30932b731f71aa59a0805c0"
-        },
-        {
-          "channel_name": "MotoGP FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd",
-          "kid": "e03f302ec4dabcccca82cc9f76731ec9",
-          "key": "53ea1027d2bf2893a552cf15bc0366de"
-        },
-        {
-          "channel_name": "SP0TV FHD",
-          "stream_url": "https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd",
-          "kid": "7eea72d6075245a99ee3255603d58853",
-          "key": "6848ef60575579bf4d415db1032153ed"
-        },
-        {
-          "channel_name": "SKY TOP EVENT FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "kid": "368bd4ebe301406897324bc777650411",
-          "key": "69d27c2c2b7de927d67aacc973259901"
         }
       ]
     },
@@ -186,34 +68,6 @@
         {
           "channel_name": "LOW QUALITY (USE VPN)",
           "stream_url": "http://193.47.62.41/hls/DEDEDEDEAA.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "SPORTS LIVE",
-      "Category": "Other",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "SPORTS LIVE",
-        "teamA": "SPORTS LIVE",
-        "teamB": "SPORTS LIVE",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXjkLQo2g5ENJMJlMOF-F_LJH5AhLJ22D3GbNx95sNFA&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXjkLQo2g5ENJMJlMOF-F_LJH5AhLJ22D3GbNx95sNFA&s=10",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "NFL SERVER FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/jvrno3jef2/out/v1/0f66f4d875f04d7d91f6210461dd7b52/cenc.mpd",
-          "kid": "b6e646d15d2ddfcf74c41ef6574b90fc",
-          "key": "5c8bb38d3758dca73ad0ba63d6ba2841"
-        },
-        {
-          "channel_name": "NFL NETWORK HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/54923/load-playlist-multi?&.m3u8",
           "kid": "",
           "key": ""
         }
@@ -320,663 +174,31 @@
       ]
     },
     {
-      "event_name": "Liga de Primera",
+      "event_name": "Kenya Police Vs Muranga Seal",
       "Category": "Football",
       "status": "live",
       "start_time": "",
       "eventInfo": {
-        "eventName": "Liga de Primera",
-        "teamA": "Liga de Primera",
-        "teamB": "Liga de Primera",
-        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/11653/image/dark",
-        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/11653/image/dark",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "D Concepcion vs U De Chile",
-          "stream_url": "http://193.47.62.41/hls/zoooAA.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "U Catolica vs Huachipato",
-          "stream_url": "http://193.47.62.41/hls/zoooAAA.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "New Zealand Vs India",
-      "Category": "Cricket",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "International",
-        "teamA": "New Zealand",
-        "teamB": "India",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1794815049540x302.jpg"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT1UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "WILLOW SPORTS FHD.",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qjapalu8cw/out/v1/a5366b26efa3446ea41699d78eb06a68/cenc.mpd",
-          "kid": "bc9a3702a01b3be164436b8954a2fbbb",
-          "key": "2416a00c47bd045286c8592295865bd7"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qjapalu8cw/out/v1/a5366b26efa3446ea41699d78eb06a68/cenc.mpd",
-          "kid": "bc9a3702a01b3be164436b8954a2fbbb",
-          "key": "2416a00c47bd045286c8592295865bd7"
-        },
-        {
-          "channel_name": "TNT4UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "kid": "fa34fa8c90336dd528c7a23871cad1fe",
-          "key": "552a78d1aeb74f1650d68255c5749408"
-        },
-        {
-          "channel_name": "TNT2UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "kid": "f3df7843080ae743bf865dc5fdf64c68",
-          "key": "567c863bc12eb74788ea74888c042e1b"
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/qaqaqa.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
-          "kid": "bc9a3702a01b3be164436b8954a2fbbb",
-          "key": "2416a00c47bd045286c8592295865bd7"
-        },
-        {
-          "channel_name": "SONYLIV PPV ENG AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd",
-          "kid": "97c3b7b8cef4db4f59ab9b91b2c69a68",
-          "key": "ef22d247c65a0f8ead4de2fbdcbccea4"
-        },
-        {
-          "channel_name": "SONYLIV ENG - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SONYLIV HIN - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
-          "kid": "bc9a3702a01b3be164436b8954a2fbbb",
-          "key": "2416a00c47bd045286c8592295865bd7"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SONYLIV TAM - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SONYLIV TEL - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SONYLIV KAN - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Atlético Mineiro Vs Vasco da Gama",
-      "Category": "Football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Campeonato Brasileiro Série A",
-        "teamA": "Atlético Mineiro",
-        "teamB": "Vasco da Gama",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1977/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1974/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "FHD STREAMING",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
-          "kid": "9dc40460c93087aea84d6315f08ecb64",
-          "key": "f69c8d4624fddff4ca89bd0b31bdc4a7"
-        },
-        {
-          "channel_name": "PREMIERER1 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd",
-          "kid": "56b79c1782b30e6b6fc973b0e8fd4104",
-          "key": "fa38aaa865a57eda7c77444697ba8ed3"
-        },
-        {
-          "channel_name": "SM IPTV",
-          "stream_url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
-          "kid": "9dc40460c93087aea84d6315f08ecb64",
-          "key": "f69c8d4624fddff4ca89bd0b31bdc4a7"
-        }
-      ]
-    },
-    {
-      "event_name": "New York Knicks Vs Atlanta Hawks",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "New York Knicks",
-        "teamB": "Atlanta Hawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "eventName": "Kenya Premier League",
+        "teamA": "Kenya Police",
+        "teamB": "Muranga Seal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/291904/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/332427/image",
         "logo": ""
       },
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61499/load-playlist-multi?&.m3u8",
+          "stream_url": "http://193.47.62.41/hls/ZJJJJ.m3u8",
           "kid": "",
           "key": ""
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61502/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://www.rtmpcdn.com/live/b6f461d3-dc0d-4b2b-9069-a1ab89c32307.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.50/hls/CNNNAA.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Toronto Raptors Vs Denver Nuggets",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Toronto Raptors",
-        "teamB": "Denver Nuggets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TSN4 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "kid": "abc5b2883121012850ebda05b528c5ec",
-          "key": "e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "channel_name": "TSN5 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "kid": "385ceb9714b75e0cef61254f80b31002",
-          "key": "18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61501/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "HD QUALITY 4",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61496/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "HD QUALITY 4",
-          "stream_url": "https://www.rtmpcdn.com/live/6f15a5a6-7d00-4265-aad3-0562d8288ca9.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.50/hls/CNNNAAA.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "TSN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d"
-        }
-      ]
-    },
-    {
-      "event_name": "Portland Trail Blazers Vs New Orleans Pelicans",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Portland Trail Blazers",
-        "teamB": "New Orleans Pelicans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61497/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://www.rtmpcdn.com/live/addd7cb3-41cb-43c0-9abb-8320839a8784.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/CNNNA.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Detroit Pistons Vs Orlando Magic",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Detroit Pistons",
-        "teamB": "Orlando Magic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61500/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://www.rtmpcdn.com/live/97fd7880-9e79-462c-a085-f59ddb78234c.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.55/hls/CNNN.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Panama Vs Bahamas",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "FIBA World Cup Qualification, Americas",
-        "teamA": "Panama",
-        "teamB": "Bahamas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6135/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/72794/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "D SPORTS ++ FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
-          "kid": "83f81c4cc1443991543de4e22eea7586",
-          "key": "ddfd7ca653d6f35543d8edb3c688e20f"
-        },
-        {
-          "channel_name": "D SPORTS2+ FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-          "kid": "03f12d6a3dbfd3a6fa7dd7f6417e0c11",
-          "key": "ea07b87acdf2e45be824cde4a1cf3504"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61503/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "LOW QUALITY (USE VPN)",
-          "stream_url": "http://193.47.62.41/hls/SZSZSZa.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Puerto Rico Vs Uruguay",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "FIBA World Cup Qualification, Americas",
-        "teamA": "Puerto Rico",
-        "teamB": "Uruguay",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6136/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/36225/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "D SPORTS ++ FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
-          "kid": "83f81c4cc1443991543de4e22eea7586",
-          "key": "ddfd7ca653d6f35543d8edb3c688e20f"
-        },
-        {
-          "channel_name": "D SPORTS2+ FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-          "kid": "03f12d6a3dbfd3a6fa7dd7f6417e0c11",
-          "key": "ea07b87acdf2e45be824cde4a1cf3504"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61504/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Washington Huskies Vs Norfolk State",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NCAA Men's Division I",
-        "teamA": "Washington Huskies",
-        "teamB": "Norfolk State",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34612/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/66380/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61513/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Cleveland Browns Vs Las Vegas Raiders",
-      "Category": "American football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NFL",
-        "teamA": "Cleveland Browns",
-        "teamB": "Las Vegas Raiders",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4417/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4390/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TSN1 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN3 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "kid": "d3250252765347a0c2603c6cb4869f8c",
-          "key": "0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "TSN5 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "kid": "385ceb9714b75e0cef61254f80b31002",
-          "key": "18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "NFL SERVER+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61512/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "NFL SERVER+ HD 2",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61505/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "NFL SERVER+ HD 3",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61506/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "NFL SERVER+ HD 4",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61507/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "NFL SERVER+ HD 5",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/61508/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-las-vegas-raiders-vs-cleveland-browns-1130",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Golden State Warriors Vs Los Angeles Clippers",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Golden State Warriors",
-        "teamB": "Los Angeles Clippers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "NOVA2 SPORTS FHD",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "kid": "11223344556677889900112233445566",
-          "key": "4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Sacramento Kings Vs Minnesota Timberwolves",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Sacramento Kings",
-        "teamB": "Minnesota Timberwolves",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-minnesota-timberwolves-vs-sacramento-kings-1130",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Cruz Azul Vs Club León",
-      "Category": "Football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Liga MX, Apertura",
-        "teamA": "Cruz Azul",
-        "teamB": "Club León",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1947/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/36534/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TUDN MEXICO FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd",
-          "kid": "763ce1ebcaf23502c8cf357c6ef423e1",
-          "key": "0c5e6c0820a1ea28753721db00272411"
-        }
-      ]
-    },
-    {
-      "event_name": "BBL Women's",
-      "Category": "Cricket",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "BBL Women's",
-        "teamA": "BBL Women's",
-        "teamB": "BBL Women's",
-        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/szdmrzmnsk/out/v1/839c052919d44bcc967d19d0944b3274/cenc.mpd",
-          "kid": "ed6cbc6d1dd568da22abe5ab4bb705b6",
-          "key": "9719c35de9d4de1ae60044ffc8e04b92"
-        },
-        {
-          "channel_name": "SKY CRICKET - FHD",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/szdmrzmnsk/out/v1/839c052919d44bcc967d19d0944b3274/cenc.mpd",
-          "kid": "ed6cbc6d1dd568da22abe5ab4bb705b6",
-          "key": "9719c35de9d4de1ae60044ffc8e04b92"
-        },
-        {
-          "channel_name": "WILLOW HD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "kid": "290e09c837da78d5cd961978d390515c",
-          "key": "b748836c71e6a4ca68ef5b5652db6247"
         }
       ]
     },
     {
       "event_name": "Italy U17 Vs Tajikistan U17",
       "Category": "Football",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "U17 World Championship",
@@ -988,14 +210,14 @@
       },
       "streams": [
         {
-          "channel_name": "SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "kid": "09453ce820d65fbc675de3185f9e454c",
-          "key": "98cff9600995fa381c76fdacf3c7edae"
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQ.m3u8",
+          "kid": "",
+          "key": ""
         },
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok",
+          "channel_name": "HD STREAM",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8",
           "kid": "",
           "key": ""
         }
@@ -1004,7 +226,7 @@
     {
       "event_name": "Croatia U17 Vs Uruguay U17",
       "Category": "Football",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "U17 World Championship",
@@ -1022,8 +244,84 @@
           "key": "98cff9600995fa381c76fdacf3c7edae"
         },
         {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "Ok",
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/ZJJJJAAA.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "HD STREAM",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Snooker",
+      "Category": "Other",
+      "status": "live",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Snooker",
+        "teamA": "Snooker",
+        "teamB": "Snooker",
+        "teamAFlag": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
+        "teamBFlag": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "TNT1UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "TNT3UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
+          "key": "643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "channel_name": "TNT2UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "channel_name": "ITV4 (SD USE VPN)",
+          "stream_url": "http://193.47.62.59/hls/WJJJJJ.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "EUROSPORT EN - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kbjpsludyv/out/v1/a2cf27ad758a47449c083e3166f1c3a5/cenc.mpd",
+          "kid": "9ada9d51e521ee51230960ef875b6f42",
+          "key": "a8d895925ccabb044a2c9fa636a764f3"
+        },
+        {
+          "channel_name": "EUROSPORT CZ - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "EUROSPORT RU - AQ",
+          "stream_url": "https://spovt.ru/bpk-tv/000002478/tve/index.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/SASASAAQQ.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/SASASAAQ.m3u8",
           "kid": "",
           "key": ""
         }
@@ -1032,7 +330,7 @@
     {
       "event_name": "Brazil U17 Vs Mozambique U17",
       "Category": "Football",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "U17 World Championship",
@@ -1048,6 +346,74 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
           "kid": "09453ce820d65fbc675de3185f9e454c",
           "key": "98cff9600995fa381c76fdacf3c7edae"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "FOX1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+          "kid": "5466ebd70704bdeb657f0abf3c5ca4ef",
+          "key": "bdd79b72d8e48ed483aa623cc38a8a16"
+        },
+        {
+          "channel_name": "SPORTV BR - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "kid": "51c0ef23b17297e5c01cd7f36dd0a6ce",
+          "key": "8823f713ba6fdb9bbe0a2ad82d309a4b"
+        },
+        {
+          "channel_name": "HD STREAM",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Al Jabalin Vs Al-Ittihad",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "King's Cup",
+        "teamA": "Al Jabalin",
+        "teamB": "Al-Ittihad",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213003/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34315/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/2058/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Al Orobah Vs Al-Okhdood",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "King's Cup",
+        "teamA": "Al Orobah",
+        "teamB": "Al-Okhdood",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/114259/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/336456/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/2058/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -1066,10 +432,44 @@
       },
       "streams": [
         {
-          "channel_name": "SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "kid": "09453ce820d65fbc675de3185f9e454c",
-          "key": "98cff9600995fa381c76fdacf3c7edae"
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "NorthEast United FC Vs Punjab FC",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Indian Super League",
+        "teamA": "NorthEast United FC",
+        "teamB": "Punjab FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/174602/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/230661/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SERVER TV+ HD",
+          "stream_url": "http://162.251.160.53:8089/985/index.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/GTTTT.m3u8",
+          "kid": "",
+          "key": ""
         },
         {
           "channel_name": "SM IPTV Live",
@@ -1094,22 +494,10 @@
       },
       "streams": [
         {
-          "channel_name": "WILLOW CRICBUZZ FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd",
-          "kid": "28e9ba662d3bd7186890bd87e9645d6c",
-          "key": "d578f8b8b305687ec77544a7a7081df5"
-        },
-        {
-          "channel_name": "TNT4UK SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "kid": "fa34fa8c90336dd528c7a23871cad1fe",
-          "key": "552a78d1aeb74f1650d68255c5749408"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd",
-          "kid": "28e9ba662d3bd7186890bd87e9645d6c",
-          "key": "d578f8b8b305687ec77544a7a7081df5"
+          "channel_name": "TNT2UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b"
         },
         {
           "channel_name": "FANCODE FHD",
@@ -1122,18 +510,6 @@
           "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
           "kid": "",
           "key": ""
-        },
-        {
-          "channel_name": "TNT1 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "TNT3 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-          "key": "643e5474d9edd87c7d9091c8c97994ca"
         },
         {
           "channel_name": "FANCODE2 FHD",
@@ -1154,12 +530,24 @@
         "teamB": "Côte d'Ivoire U17",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22476/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/48857/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark"
       },
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "stream_url": "http://193.47.62.41/hls/GTTTTQQ.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "HD STREAM",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
           "kid": "",
           "key": ""
         }
@@ -1234,7 +622,7 @@
         "teamB": "Argentina U17",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22629/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/22576/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark"
       },
       "streams": [
         {
@@ -1242,6 +630,30 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
           "kid": "09453ce820d65fbc675de3185f9e454c",
           "key": "98cff9600995fa381c76fdacf3c7edae"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "FOX1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+          "kid": "5466ebd70704bdeb657f0abf3c5ca4ef",
+          "key": "bdd79b72d8e48ed483aa623cc38a8a16"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "HD STREAM",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -1256,12 +668,18 @@
         "teamB": "Morocco U17",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/48830/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/48862/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark"
       },
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "stream_url": "http://193.47.62.41/hls/ZJJJJAAA.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
           "kid": "",
           "key": ""
         }
@@ -1278,12 +696,24 @@
         "teamB": "Uzbekistan U17",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22479/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/22662/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark"
       },
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "stream_url": "http://193.47.62.41/hls/ZJJJJAAAQQQQ.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "HD STREAM",
+          "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8",
           "kid": "",
           "key": ""
         }
@@ -1300,7 +730,7 @@
         "teamB": "Trabzonspor",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/3054/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark"
       },
       "streams": [
         {
@@ -1308,48 +738,100 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
           "kid": "4fce30c060b7b0464ab765e24fee5ecc",
           "key": "65d612238736eec3794c7e75a6fd362c"
+        },
+        {
+          "channel_name": "beIN ESPNAOL FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "kid": "74cbe15488783fab07ff8c702fabafcd",
+          "key": "bb607803a49c2d6104f845e7886c971c"
+        },
+        {
+          "channel_name": "TV QUALITY",
+          "stream_url": "http://162.251.160.53:8089/13569/index.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "beIN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "kid": "0b42be2664d7e811d04f3e504e0924c5",
+          "key": "ae24090123b8c72ac5404dc152847cb8"
         }
       ]
     },
     {
-      "event_name": "Finland Vs Estonia",
-      "Category": "Basketball",
+      "event_name": "DARTS PDC",
+      "Category": "Other",
       "status": "UPCOMING",
       "start_time": "",
       "eventInfo": {
-        "eventName": "FIBA World Cup Qualification, Europe",
-        "teamA": "Finland",
-        "teamB": "Estonia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/25374/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/25373/image",
+        "eventName": "DARTS PDC",
+        "teamA": "DARTS PDC",
+        "teamB": "DARTS PDC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
         "logo": ""
       },
       "streams": [
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "channel_name": "NOVA2 SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SPORT 1 DE - FHD",
+          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+          "kid": "98f2ab49605f0469a4b97de40277fca0",
+          "key": "7ed06b6908edc372f2cb8ef2df2615d0"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.55/hls/TFFF.m3u8",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "Hungary Vs Slovenia",
-      "Category": "Basketball",
+      "event_name": "Al-Hilal Vs Al-Hazem",
+      "Category": "Football",
       "status": "UPCOMING",
       "start_time": "",
       "eventInfo": {
-        "eventName": "FIBA World Cup Qualification, Europe",
-        "teamA": "Hungary",
-        "teamB": "Slovenia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/25376/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6140/image",
-        "logo": ""
+        "eventName": "King's Cup",
+        "teamA": "Al-Hilal",
+        "teamB": "Al-Hazem",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/2058/image/dark"
       },
       "streams": [
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Al-Riyadh Vs Al-Fayha",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "King's Cup",
+        "teamA": "Al-Riyadh",
+        "teamB": "Al-Fayha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/2058/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
           "kid": "",
           "key": ""
         }
@@ -1366,7 +848,7 @@
         "teamB": "Atalanta",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/2689/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2686/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark"
       },
       "streams": [
         {
@@ -1380,26 +862,16 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
           "kid": "d9623774ac5c8c351aafe97c5fe70267",
           "key": "5164e6d05164a2d65fa8fcc962aa4861"
-        }
-      ]
-    },
-    {
-      "event_name": "Israel Vs Latvia",
-      "Category": "Basketball",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "FIBA World Cup Qualification, Europe",
-        "teamA": "Israel",
-        "teamB": "Latvia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7967/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7495/image",
-        "logo": ""
-      },
-      "streams": [
+        },
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "channel_name": "SPORT1 CZ FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-lecce-vs-atalanta-1130",
           "kid": "",
           "key": ""
         }
@@ -1444,14 +916,38 @@
         "teamB": "Galatasaray",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/3050/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3061/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark"
       },
       "streams": [
+        {
+          "channel_name": "beIN SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "kid": "27759a440e8ad821b800b3de00cd5851",
+          "key": "1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "channel_name": "beIN ESPNAOL FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "kid": "74cbe15488783fab07ff8c702fabafcd",
+          "key": "bb607803a49c2d6104f845e7886c971c"
+        },
         {
           "channel_name": "beIN SPORTS FHD³",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd",
           "kid": "4fce30c060b7b0464ab765e24fee5ecc",
           "key": "65d612238736eec3794c7e75a6fd362c"
+        },
+        {
+          "channel_name": "TV QUALITY",
+          "stream_url": "http://162.251.160.53:8089/13569/index.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -1470,8 +966,32 @@
       },
       "streams": [
         {
+          "channel_name": "TSN5 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "TOP EVENT FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901"
+        },
+        {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-ottawa-senators-vs-nashville-predators-1130",
           "kid": "",
           "key": ""
         }
@@ -1500,44 +1020,22 @@
       ]
     },
     {
-      "event_name": "Germany Vs Poland",
-      "Category": "Basketball",
+      "event_name": "Fluminense Vs Flamengo",
+      "Category": "Football",
       "status": "UPCOMING",
       "start_time": "",
       "eventInfo": {
-        "eventName": "FIBA World Cup Qualification, Europe",
-        "teamA": "Germany",
-        "teamB": "Poland",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6249/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7496/image",
-        "logo": ""
+        "eventName": "Campeonato Carioca Feminino",
+        "teamA": "Fluminense",
+        "teamB": "Flamengo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/312739/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/248722/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18897/image/dark"
       },
       "streams": [
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Croatia Vs Netherlands",
-      "Category": "Basketball",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "FIBA World Cup Qualification, Europe",
-        "teamA": "Croatia",
-        "teamB": "Netherlands",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7493/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/54343/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
           "kid": "",
           "key": ""
         }
@@ -1554,7 +1052,7 @@
         "teamB": "Celta Fortuna",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/2851/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/24336/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark"
       },
       "streams": [
         {
@@ -1562,6 +1060,12 @@
           "stream_url": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
           "kid": "a88617e904504ee291f49f0e60a51d49",
           "key": "17f92d59fde3b6d2bf4ffb48e8ca720a"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -1588,28 +1092,6 @@
       ]
     },
     {
-      "event_name": "France Vs Sweden",
-      "Category": "Basketball",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "FIBA World Cup Qualification, Europe",
-        "teamA": "France",
-        "teamB": "Sweden",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6248/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/54317/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
       "event_name": "Cagliari Vs AC Milan",
       "Category": "Football",
       "status": "UPCOMING",
@@ -1620,14 +1102,44 @@
         "teamB": "AC Milan",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/2719/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark"
       },
       "streams": [
+        {
+          "channel_name": "TNT1UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        },
         {
           "channel_name": "beIN3 ENGLISH FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "kid": "7995c724a13748ed970840a8ab5bb9b3",
           "key": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xndkh2g9up/out/v1/65981ddb85a7494ca4d49accea19fcdd/cenc.mpd",
+          "kid": "629029ca41dadcd0d3aa081a21f360d5",
+          "key": "296533561cb71f9bd730b617d6e98a33"
+        },
+        {
+          "channel_name": "SPORT1 CZ FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-cagliari-vs-ac-milan-1130",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -1656,6 +1168,24 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
           "kid": "0b42be2664d7e811d04f3e504e0924c5",
           "key": "ae24090123b8c72ac5404dc152847cb8"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "82dfca238e8c4b430a3269db71965db9",
+          "key": "a00b28caf4ac628e77a553d440c0ddca"
+        },
+        {
+          "channel_name": "CazéTV BR FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
+          "kid": "34475edab991ad5e92548aebd710410a",
+          "key": "501b209cccd323ac00bf5ac15b406cb4"
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-espanyol-vs-getafe-1130",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -1670,12 +1200,18 @@
         "teamB": "Sporting Braga",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/36365/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark"
       },
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "stream_url": "http://162.251.160.53:8089/16442/index.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
           "kid": "",
           "key": ""
         }
@@ -1692,7 +1228,7 @@
         "teamB": "Famalicão",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/3006/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/49531/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark"
       },
       "streams": [
         {
@@ -1706,6 +1242,142 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "kid": "7995c724a13748ed970840a8ab5bb9b3",
           "key": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "beIN SPORTS US FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "kid": "27759a440e8ad821b800b3de00cd5851",
+          "key": "1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "channel_name": "beIN Español FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "kid": "74cbe15488783fab07ff8c702fabafcd",
+          "key": "bb607803a49c2d6104f845e7886c971c"
+        },
+        {
+          "channel_name": "TV QUALITY",
+          "stream_url": "http://162.251.160.53:8089/15789/index.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "New Zealand Vs India",
+      "Category": "Cricket",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "International",
+        "teamA": "New Zealand",
+        "teamB": "India",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1794815049540x302.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "SonyLiv FHD (ENG)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd",
+          "kid": "97c3b7b8cef4db4f59ab9b91b2c69a68",
+          "key": "ef22d247c65a0f8ead4de2fbdcbccea4"
+        },
+        {
+          "channel_name": "TNT1UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "WILLOW SPORTS FHD.",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qjapalu8cw/out/v1/a5366b26efa3446ea41699d78eb06a68/cenc.mpd",
+          "kid": "bc9a3702a01b3be164436b8954a2fbbb",
+          "key": "2416a00c47bd045286c8592295865bd7"
+        },
+        {
+          "channel_name": "SonyLiv - ALT",
+          "stream_url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd",
+          "kid": "97c3b7b8cef4db4f59ab9b91b2c69a68",
+          "key": "ef22d247c65a0f8ead4de2fbdcbccea4"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qjapalu8cw/out/v1/a5366b26efa3446ea41699d78eb06a68/cenc.mpd",
+          "kid": "bc9a3702a01b3be164436b8954a2fbbb",
+          "key": "2416a00c47bd045286c8592295865bd7"
+        },
+        {
+          "channel_name": "TNT4UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+          "kid": "fa34fa8c90336dd528c7a23871cad1fe",
+          "key": "552a78d1aeb74f1650d68255c5749408"
+        },
+        {
+          "channel_name": "TNT2UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/qaqaqa.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
+          "kid": "bc9a3702a01b3be164436b8954a2fbbb",
+          "key": "2416a00c47bd045286c8592295865bd7"
+        },
+        {
+          "channel_name": "SONYLIV ENG - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SONYLIV HIN - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
+          "kid": "bc9a3702a01b3be164436b8954a2fbbb",
+          "key": "2416a00c47bd045286c8592295865bd7"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SONYLIV TAM - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SONYLIV TEL - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SONYLIV KAN - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -1750,6 +1422,28 @@
           "stream_url": "https://file.genoads.com/ch1.m3u8",
           "kid": "",
           "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Connecticut Huskies Vs Rider Broncs",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NCAA Men's Division I",
+        "teamA": "Connecticut Huskies",
+        "teamB": "Rider Broncs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34598/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/86830/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "FOX1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+          "kid": "5466ebd70704bdeb657f0abf3c5ca4ef",
+          "key": "bdd79b72d8e48ed483aa623cc38a8a16"
         }
       ]
     },
@@ -1830,6 +1524,18 @@
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "kid": "",
           "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-denver-nuggets-vs-detroit-pistons-1201",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -1852,6 +1558,18 @@
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "kid": "",
           "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-washington-wizards-vs-charlotte-hornets-1201",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -1870,8 +1588,26 @@
       },
       "streams": [
         {
+          "channel_name": "PREMIERE2 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "kid": "1a5df53609ebc9857898c490f4724918",
+          "key": "77f62980d582ec541280796acf8b2d19"
+        },
+        {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-columbus-blue-jackets-vs-pittsburgh-penguins-1201",
           "kid": "",
           "key": ""
         }
@@ -1894,6 +1630,18 @@
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-carolina-hurricanes-vs-new-york-rangers-1201",
           "kid": "",
           "key": ""
         }
@@ -1954,8 +1702,38 @@
       },
       "streams": [
         {
+          "channel_name": "TSN5 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "TSN4 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "kid": "abc5b2883121012850ebda05b528c5ec",
+          "key": "e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "NOVA2 SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-los-angeles-lakers-vs-houston-rockets-1201",
           "kid": "",
           "key": ""
         }
@@ -1980,6 +1758,18 @@
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "kid": "",
           "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-oklahoma-city-thunder-vs-brooklyn-nets-1201",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -1998,8 +1788,26 @@
       },
       "streams": [
         {
+          "channel_name": "NOVA1 SPORTS FHD",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "kid": "11223344556677889900112233445566",
+          "key": "4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-philadelphia-flyers-vs-toronto-maple-leafs-1201",
           "kid": "",
           "key": ""
         }
@@ -2024,6 +1832,18 @@
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "kid": "",
           "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-chicago-blackhawks-vs-winnipeg-jets-1201",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -2046,6 +1866,18 @@
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
           "kid": "",
           "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-boston-celtics-vs-dallas-mavericks-1201",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -2066,6 +1898,18 @@
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-san-antonio-spurs-vs-milwaukee-bucks-1201",
           "kid": "",
           "key": ""
         }
@@ -2094,22 +1938,88 @@
       ]
     },
     {
-      "event_name": "Tampa Bay Buccaneers Vs Carolina Panthers",
+      "event_name": "Carolina Panthers Vs Tampa Bay Buccaneers",
       "Category": "American football",
       "status": "UPCOMING",
       "start_time": "",
       "eventInfo": {
         "eventName": "NFL",
-        "teamA": "Tampa Bay Buccaneers",
-        "teamB": "Carolina Panthers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4388/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4415/image",
+        "teamA": "Carolina Panthers",
+        "teamB": "Tampa Bay Buccaneers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4388/image",
         "logo": ""
       },
       "streams": [
         {
-          "channel_name": "SERVER TV+ HD",
-          "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "channel_name": "TSN1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN3 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "kid": "d3250252765347a0c2603c6cb4869f8c",
+          "key": "0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "TOP EVENT FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "channel_name": "NFL SERVER+ HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61512/load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "NFL SERVER+ HD 2",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61505/load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "NFL SERVER+ HD 3",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61506/load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "NFL SERVER+ HD 4",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61507/load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "NFL SERVER+ HD 5",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/61508/load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.59/hls/JJ888.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.50/hls/JJ888Q.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-carolina-panthers-vs-tampa-bay-buccaneers-1201",
           "kid": "",
           "key": ""
         }
@@ -2130,8 +2040,26 @@
       },
       "streams": [
         {
+          "channel_name": "TSN2 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "kid": "85b277daf5aae05833fe43a68f587968",
+          "key": "d52d7e9bc0bcd98787efd547ac91eca0"
+        },
+        {
+          "channel_name": "PREMIER1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "kid": "1444f4235529f183f0a5a486befe9cdb",
+          "key": "e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
           "kid": "",
           "key": ""
         }
@@ -2154,6 +2082,148 @@
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-new-orleans-pelicans-vs-sacramento-kings-1201",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "BBL Women's",
+      "Category": "Cricket",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "BBL Women's",
+        "teamA": "BBL Women's",
+        "teamB": "BBL Women's",
+        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
+        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/szdmrzmnsk/out/v1/839c052919d44bcc967d19d0944b3274/cenc.mpd",
+          "kid": "ed6cbc6d1dd568da22abe5ab4bb705b6",
+          "key": "9719c35de9d4de1ae60044ffc8e04b92"
+        },
+        {
+          "channel_name": "SKY CRICKET - FHD",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/szdmrzmnsk/out/v1/839c052919d44bcc967d19d0944b3274/cenc.mpd",
+          "kid": "ed6cbc6d1dd568da22abe5ab4bb705b6",
+          "key": "9719c35de9d4de1ae60044ffc8e04b92"
+        },
+        {
+          "channel_name": "WILLOW HD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "kid": "290e09c837da78d5cd961978d390515c",
+          "key": "b748836c71e6a4ca68ef5b5652db6247"
+        }
+      ]
+    },
+    {
+      "event_name": "Melbourne Renegades Women Vs Brisbane Heat Women",
+      "Category": "Cricket",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Women's Big Bash League",
+        "teamA": "Melbourne Renegades Women",
+        "teamB": "Brisbane Heat Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/274887/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/274884/image",
+        "logo": "https://www.fancode.com/skillup-uploads/cms-media/WBBL-Mini.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nb14sjgwkq/out/v1/b20e9c4b2b3f4f13a89fdb1df6f1a87a/cenc.mpd",
+          "kid": "5529556916ecaacca4fc0be87c6fb2e6",
+          "key": "8426e4dba52832a2ef3072e8ec743f37"
+        },
+        {
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "WILLOW HD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "kid": "290e09c837da78d5cd961978d390515c",
+          "key": "b748836c71e6a4ca68ef5b5652db6247"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250426_english_hls_755ab186bb6096_1ta-di_h264/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Vissel Kobe Vs Newcastle Jets",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "AFC Champions League Elite",
+        "teamA": "Vissel Kobe",
+        "teamB": "Newcastle Jets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3146/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image",
+        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4248768_53053_VIS_NJ_fc-web.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Kashiwa Reysol Vs Công An Hà Nội",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "AFC Champions League Elite",
+        "teamA": "Kashiwa Reysol",
+        "teamB": "Công An Hà Nội",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3140/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/193616/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
           "kid": "",
           "key": ""
         }
@@ -2266,6 +2336,72 @@
       ]
     },
     {
+      "event_name": "Sabah FK Vs İmişli FK",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Azerbaijan Cup",
+        "teamA": "Sabah FK",
+        "teamB": "İmişli FK",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/267828/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/452296/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/740/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Johor Darul Ta'zim Vs Daejeon Hana Citizen",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "AFC Champions League Elite",
+        "teamA": "Johor Darul Ta'zim",
+        "teamB": "Daejeon Hana Citizen",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3327/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7645/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Beijing Guoan Vs Ratchaburi",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "AFC Champions League Elite",
+        "teamA": "Beijing Guoan",
+        "teamB": "Ratchaburi",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3376/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
+        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4248772_53053_BEI_RAT_fc-web.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "Mali U17 Vs Dominican Republic U17",
       "Category": "Football",
       "status": "UPCOMING",
@@ -2276,12 +2412,18 @@
         "teamB": "Dominican Republic U17",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/203876/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/316489/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark"
       },
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
           "kid": "",
           "key": ""
         }
@@ -2298,12 +2440,18 @@
         "teamB": "Senegal U17",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22578/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/323076/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark"
       },
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
           "kid": "",
           "key": ""
         }
@@ -2320,12 +2468,40 @@
         "teamB": "Japan U17",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22652/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/22618/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark"
       },
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Al-Taawoun Vs Al Wehda",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "King's Cup",
+        "teamA": "Al-Taawoun",
+        "teamB": "Al Wehda",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56021/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/32994/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/2058/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
           "kid": "",
           "key": ""
         }
@@ -2342,12 +2518,348 @@
         "teamB": "China U17",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/22478/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/468402/image",
-        "logo": ""
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark"
       },
       "streams": [
         {
           "channel_name": "SERVER TV+ HD",
           "stream_url": "https://file.genoads.com/ch1.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "VfB Stuttgart Vs SG Dynamo Dresden",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "DFB Pokal",
+        "teamA": "VfB Stuttgart",
+        "teamB": "SG Dynamo Dresden",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2677/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2595/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Antequera Vs Levante UD",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Copa del Rey",
+        "teamA": "Antequera",
+        "teamB": "Levante UD",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24323/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2849/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Huesca Vs Girona FC",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Copa del Rey",
+        "teamA": "Huesca",
+        "teamB": "Girona FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24265/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "CR Belouizdad Vs AS Douanes",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "CAF Confederations Cup",
+        "teamA": "CR Belouizdad",
+        "teamB": "AS Douanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/42207/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/339159/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1115/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "SD Ponferradina Vs FC Andorra",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Copa del Rey",
+        "teamA": "SD Ponferradina",
+        "teamB": "FC Andorra",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6195/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/324871/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Leyton Orient Vs Peterborough United",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "League One",
+        "teamA": "Leyton Orient",
+        "teamB": "Peterborough United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/83/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/54/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Albacete Balompié Vs UD Las Palmas",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Copa del Rey",
+        "teamA": "Albacete Balompié",
+        "teamB": "UD Las Palmas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Blackpool Vs Luton Town",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "League One",
+        "teamA": "Blackpool",
+        "teamB": "Luton Town",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/67/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/72/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Barnsley Vs Wycombe Wanderers",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "League One",
+        "teamA": "Barnsley",
+        "teamB": "Wycombe Wanderers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/23/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/62/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "FC Bayern München Vs Hertha BSC",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "DFB Pokal",
+        "teamA": "FC Bayern München",
+        "teamB": "Hertha BSC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2528/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/217/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Plymouth Argyle Vs Bromley",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "League One",
+        "teamA": "Plymouth Argyle",
+        "teamB": "Bromley",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/71/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/180/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Burton Albion Vs Wigan Athletic",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "League One",
+        "teamA": "Burton Albion",
+        "teamB": "Wigan Athletic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/134/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/49/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Mansfield Town Vs Stockport County",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "League One",
+        "teamA": "Mansfield Town",
+        "teamB": "Stockport County",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/70/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/10/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "CE Europa Vs Rayo Vallecano",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Copa del Rey",
+        "teamA": "CE Europa",
+        "teamB": "Rayo Vallecano",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/135672/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2818/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Inter Vs Genoa",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Coppa Italia",
+        "teamA": "Inter",
+        "teamB": "Genoa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2713/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
           "kid": "",
           "key": ""
         }
@@ -2518,6 +3030,248 @@
         {
           "channel_name": "FANCODE [IND]",
           "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250646_english_hls_8d86f1035015061_1ta-di_h264/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Real Sociedad Vs Real Madrid",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "LaLiga",
+        "teamA": "Real Sociedad",
+        "teamB": "Real Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2824/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
+        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247791_53004_RS_RM_FC-Web.png"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Manchester City Vs Leeds United",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Manchester City",
+        "teamB": "Leeds United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Liverpool FC Vs Sunderland",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Liverpool FC",
+        "teamB": "Sunderland",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Chelsea Vs Crystal Palace",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Chelsea",
+        "teamB": "Crystal Palace",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Hull City Vs Nottingham Forest",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Hull City",
+        "teamB": "Nottingham Forest",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/14/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Como Vs Cremonese",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Coppa Italia",
+        "teamA": "Como",
+        "teamB": "Cremonese",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2704/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2761/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Aston Villa Vs Everton",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Aston Villa",
+        "teamB": "Everton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Bournemouth Vs Brighton & Hove Albion",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Bournemouth",
+        "teamB": "Brighton & Hove Albion",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Newcastle United Vs Manchester United",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Newcastle United",
+        "teamB": "Manchester United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Brentford Vs Arsenal",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Brentford",
+        "teamB": "Arsenal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/50/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "FC Barcelona Vs Atlético Madrid",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "LaLiga",
+        "teamA": "FC Barcelona",
+        "teamB": "Atlético Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "Ok",
           "kid": "",
           "key": ""
         }
@@ -2822,6 +3576,58 @@
           "stream_url": "http://193.47.62.41/hls/RIIIAA.m3u8",
           "kid": "",
           "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "MotorGP",
+      "Category": "Motorsports",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "MotorGP",
+        "teamA": "MotorGP",
+        "teamB": "MotorGP",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP_edH54wS35dUnT7EWMWImcprIRvpU0pFFJ0wArz-gQ&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP_edH54wS35dUnT7EWMWImcprIRvpU0pFFJ0wArz-gQ&s=10",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "TNT2UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "channel_name": "FANCODE1 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "82dfca238e8c4b430a3269db71965db9",
+          "key": "a00b28caf4ac628e77a553d440c0ddca"
+        },
+        {
+          "channel_name": "SKY SPORT MIX FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
+          "key": "a883237ef30932b731f71aa59a0805c0"
+        },
+        {
+          "channel_name": "MotoGP FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd",
+          "kid": "e03f302ec4dabcccca82cc9f76731ec9",
+          "key": "53ea1027d2bf2893a552cf15bc0366de"
+        },
+        {
+          "channel_name": "SP0TV FHD",
+          "stream_url": "https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd",
+          "kid": "7eea72d6075245a99ee3255603d58853",
+          "key": "6848ef60575579bf4d415db1032153ed"
+        },
+        {
+          "channel_name": "SKY TOP EVENT FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901"
         }
       ]
     },
@@ -3314,60 +4120,14 @@
       ]
     },
     {
-      "event_name": "2nd Test - Day 4",
-      "Category": "Cricket",
-      "status": "live",
-      "start_time": "",
+      "event_name": "Benfica vs FC Famalicao",
+      "Category": "Football",
+      "status": "upcoming",
+      "start_time": "2026-11-30T20:15:00.000Z",
       "eventInfo": {
-        "eventName": "India Tour of New Zealand 2026",
-        "teamA": "2nd Test - Day 4",
-        "teamB": "",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg"
-      },
-      "streams": [
-        {
-          "channel_name": "Sony Sports Ten 5 (ENG)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796046793~acl=/*~id=56876055676991589234113995858715~hmac=032aa8f26031a091072110e525336c2c574e89ed8f8f047b469cbf244c619d58",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "Sony Sports Ten 5 (HIN)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796046793~acl=/*~id=56876055676991589234113995858715~hmac=032aa8f26031a091072110e525336c2c574e89ed8f8f047b469cbf244c619d58",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "Sony Sports Ten 5 (TAM)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796046793~acl=/*~id=56876055676991589234113995858715~hmac=032aa8f26031a091072110e525336c2c574e89ed8f8f047b469cbf244c619d58",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "Sony Sports Ten 5 (TEL)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796046793~acl=/*~id=56876055676991589234113995858715~hmac=032aa8f26031a091072110e525336c2c574e89ed8f8f047b469cbf244c619d58",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "Sony Sports Ten 5 (KAN)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796046793~acl=/*~id=56876055676991589234113995858715~hmac=032aa8f26031a091072110e525336c2c574e89ed8f8f047b469cbf244c619d58",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "NFL RedZone",
-      "Category": "American-football",
-      "status": "live",
-      "start_time": "2026-11-29T16:00:00.000Z",
-      "eventInfo": {
-        "eventName": "NFL RedZone",
-        "teamA": "NFL RedZone",
-        "teamB": "",
+        "eventName": "Benfica vs FC Famalicao",
+        "teamA": "Benfica",
+        "teamB": "FC Famalicao",
         "teamAFlag": "",
         "teamBFlag": "",
         "logo": ""
@@ -3375,21 +4135,87 @@
       "streams": [
         {
           "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-nfl-redzone",
+          "stream_url": "https://trendy48.site/embed/m-benfica-vs-fc-famalicao-1130",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "LA Clippers vs Golden State Warriors",
+      "event_name": "Casa Pia vs Braga",
+      "Category": "Football",
+      "status": "upcoming",
+      "start_time": "2026-11-30T20:15:00.000Z",
+      "eventInfo": {
+        "eventName": "Casa Pia vs Braga",
+        "teamA": "Casa Pia",
+        "teamB": "Braga",
+        "teamAFlag": "",
+        "teamBFlag": "",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-casa-pia-vs-braga-1130",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Goztepe vs Trabzonspor",
+      "Category": "Football",
+      "status": "upcoming",
+      "start_time": "2026-11-30T16:00:00.000Z",
+      "eventInfo": {
+        "eventName": "Goztepe vs Trabzonspor",
+        "teamA": "Goztepe",
+        "teamB": "Trabzonspor",
+        "teamAFlag": "",
+        "teamBFlag": "",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-goztepe-vs-trabzonspor-1130",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Besiktas vs Galatasaray",
+      "Category": "Football",
+      "status": "upcoming",
+      "start_time": "2026-11-30T18:00:00.000Z",
+      "eventInfo": {
+        "eventName": "Besiktas vs Galatasaray",
+        "teamA": "Besiktas",
+        "teamB": "Galatasaray",
+        "teamAFlag": "",
+        "teamBFlag": "",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-besiktas-vs-galatasaray-1130",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Rider Broncs vs UConn Huskies",
       "Category": "Basketball",
-      "status": "live",
-      "start_time": "2026-11-30T01:30:00.000Z",
+      "status": "upcoming",
+      "start_time": "2026-11-30T23:30:00.000Z",
       "eventInfo": {
-        "eventName": "LA Clippers vs Golden State Warriors",
-        "teamA": "LA Clippers",
-        "teamB": "Golden State Warriors",
+        "eventName": "Rider Broncs vs UConn Huskies",
+        "teamA": "Rider Broncs",
+        "teamB": "UConn Huskies",
         "teamAFlag": "",
         "teamBFlag": "",
         "logo": ""
@@ -3397,7 +4223,51 @@
       "streams": [
         {
           "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-la-clippers-vs-golden-state-warriors-1130",
+          "stream_url": "https://trendy48.site/embed/m-rider-broncs-vs-uconn-huskies-1130",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Montreal Canadiens vs Utah Mammoth",
+      "Category": "Hockey",
+      "status": "upcoming",
+      "start_time": "2026-12-01T02:30:00.000Z",
+      "eventInfo": {
+        "eventName": "Montreal Canadiens vs Utah Mammoth",
+        "teamA": "Montreal Canadiens",
+        "teamB": "Utah Mammoth",
+        "teamAFlag": "",
+        "teamBFlag": "",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-montreal-canadiens-vs-utah-mammoth-1201",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "WWE Monday Night Raw",
+      "Category": "Wwe",
+      "status": "upcoming",
+      "start_time": "2026-12-01T01:00:00.000Z",
+      "eventInfo": {
+        "eventName": "WWE Monday Night Raw",
+        "teamA": "WWE Monday Night Raw",
+        "teamB": "",
+        "teamAFlag": "",
+        "teamBFlag": "",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-wwe-monday-night-raw-1201",
           "kid": "",
           "key": ""
         }
