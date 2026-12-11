@@ -1,57 +1,133 @@
 {
   "name": "AryanStreams Master Sports Feed",
   "owner": "AryanStreams Global",
-  "last_update_time": "1:49:25 AM 11/12/2026",
-  "total_matches": 29,
-  "live_match": 18,
+  "last_update_time": "5:41:01 PM 11/12/2026",
+  "total_matches": 25,
+  "live_match": 11,
   "matches": [
     {
-      "event_name": "West Indies Women vs Pakistan Women",
+      "event_name": "Australia Vs New Zealand",
       "Category": "Cricket",
       "status": "live",
-      "start_time": "2026-12-11 04:00:00 IST",
+      "start_time": "",
       "eventInfo": {
-        "eventName": "West Indies Women vs Pakistan Women",
-        "teamA": "West Indies Women",
-        "teamB": "Pakistan Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark"
+        "eventName": "Test Trans-Tasman Trophy",
+        "teamA": "Australia",
+        "teamB": "New Zealand",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+        "logo": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png"
       },
       "streams": [
         {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "kid": "fa34fa8c90336dd528c7a23871cad1fe",
-          "key": "552a78d1aeb74f1650d68255c5749408"
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd",
+          "kid": "8067349910a113946777931acd90f325",
+          "key": "58561157f7f7a3280f912503a0d170aa"
         },
         {
-          "channel_name": "WILLOW - AQ",
+          "channel_name": "TNT1UK SPORTS FHD ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd",
+          "kid": "8067349910a113946777931acd90f325",
+          "key": "58561157f7f7a3280f912503a0d170aa"
+        },
+        {
+          "channel_name": "EUROSPORT FHD",
+          "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "kid": "12ed56d780abcfebcd23aa27e4ac5015",
+          "key": "6784567890abcfebcd23aa27e4ac2814"
+        },
+        {
+          "channel_name": "LOW QUALITY (USE VPN)",
+          "stream_url": "http://193.47.62.41/hls/A333Q.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "TNT2UK SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "kid": "f3df7843080ae743bf865dc5fdf64c68",
+          "key": "567c863bc12eb74788ea74888c042e1b"
+        },
+        {
+          "channel_name": "FANCODE1 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "WILLOW AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hgubfaitth/out/v1/2b80cc5e1ae5441b93ac707c0f1e2e8b/cenc.mpd",
+          "kid": "c3b159f13e02f418a94b826ab7c1777a",
+          "key": "713b7e644cfc2cc25debf2d34363c0bb"
+        },
+        {
+          "channel_name": "FANCODE AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "WILLOW SPORTS AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
           "kid": "290e09c837da78d5cd961978d390515c",
           "key": "b748836c71e6a4ca68ef5b5652db6247"
         },
         {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251260_english_hls_d44875cc049423_7ta-di_h264/index.m3u8",
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "South Africa Women vs India Women",
-      "Category": "Cricket",
-      "status": "upcoming",
-      "start_time": "2026-12-11 13:30:00 IST",
+      "event_name": "TENNIS | EVENTO",
+      "Category": "Other",
+      "status": "live",
+      "start_time": "",
       "eventInfo": {
-        "eventName": "South Africa Women vs India Women",
+        "eventName": "TENNIS | EVENTO",
+        "teamA": "TENNIS | EVENTO",
+        "teamB": "TENNIS | EVENTO",
+        "teamAFlag": "https://i.ibb.co/jPv7P49q/Sktenn.png",
+        "teamBFlag": "https://i.ibb.co/jPv7P49q/Sktenn.png",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "TSN1 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "kid": "14eeabf30c14b7fbf3008c03099ce011",
+          "key": "17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN4 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "kid": "abc5b2883121012850ebda05b528c5ec",
+          "key": "e5250924f4b738905f7163a0134587a7"
+        }
+      ]
+    },
+    {
+      "event_name": "South Africa Women Vs India Women",
+      "Category": "Cricket",
+      "status": "live",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Test International, Women",
         "teamA": "South Africa Women",
         "teamB": "India Women",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
@@ -60,10 +136,28 @@
       },
       "streams": [
         {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q9sxmfsvmw/out/v1/dd951f9edb7f4e8c93168c7c79c4b488/cenc.mpd",
+          "kid": "1f05c1406225822d64a481123fb1fecd",
+          "key": "d467ae1dd1115d8758db07e863e10a59"
+        },
+        {
+          "channel_name": "SKY CRICKET FHD",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/q9sxmfsvmw/out/v1/dd951f9edb7f4e8c93168c7c79c4b488/cenc.mpd",
+          "kid": "1f05c1406225822d64a481123fb1fecd",
+          "key": "d467ae1dd1115d8758db07e863e10a59"
+        },
+        {
           "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd",
-          "kid": "3ffc72e61f4c8961018aba9dda495289",
-          "key": "d5184645bbd9fa0ea8fa1783ab86166c"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd",
+          "kid": "5d2a32cc5f3879736fff1ff3010b548e",
+          "key": "58f4a41ef23f36b63d9c2899c14a0b4d"
         },
         {
           "channel_name": "SKY CRICKET AQ",
@@ -73,15 +167,9 @@
         },
         {
           "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd",
-          "kid": "3ffc72e61f4c8961018aba9dda495289",
-          "key": "d5184645bbd9fa0ea8fa1783ab86166c"
-        },
-        {
-          "channel_name": "SS SPORTS 1 - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
-          "kid": "b7cdde012ce04e90a08b90622e020000",
-          "key": "13603245acab444faef6cab5198de55f"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ufqkf1fksj/out/v1/25aa8d25edeb42b7bb6f7cdf12e656e3/cenc.mpd",
+          "kid": "5d2a32cc5f3879736fff1ff3010b548e",
+          "key": "58f4a41ef23f36b63d9c2899c14a0b4d"
         },
         {
           "channel_name": "A SPORTS - AQ",
@@ -92,9 +180,121 @@
       ]
     },
     {
+      "event_name": "GOLF EVENTO",
+      "Category": "Other",
+      "status": "live",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "GOLF EVENTO",
+        "teamA": "GOLF EVENTO",
+        "teamB": "GOLF EVENTO",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SKY GOLF FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd",
+          "kid": "5583887653a2df2531c22aa784c3f5fc",
+          "key": "ab47a175b1912a7985daab1ac3ea160a"
+        },
+        {
+          "channel_name": "Golf Channel - HD",
+          "stream_url": "https://dash3.antik.sk/live/test_golf_channel/playlist.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Zouad vs Diani",
+      "Category": "Football",
+      "status": "live",
+      "start_time": "2026-12-12 02:00:00",
+      "eventInfo": {
+        "eventName": "PFL MENA - PFL 2026",
+        "teamA": "Zouad",
+        "teamB": "Diani",
+        "teamAFlag": "",
+        "teamBFlag": "",
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796641922540x302.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "Tapmad HD",
+          "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Al-Ittihad vs Al-Ahli",
+      "Category": "Football",
+      "status": "live",
+      "start_time": "2026-12-12 05:30:00",
+      "eventInfo": {
+        "eventName": "MATCHDAY 15 - Saudi Pro League 2026/27",
+        "teamA": "Al-Ittihad",
+        "teamB": "Al-Ahli",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978791540x302.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "Tapmad HD",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "FOX SOCCER PLUS HD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+          "kid": "f8fdf8031d531408db74b2d53586a6c6",
+          "key": "a096cfe8d70581cbd649a0fb9e5c6c9f"
+        },
+        {
+          "channel_name": "SPORTDIGITAL FUSSBALL 2 AQ",
+          "stream_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "FOX ONE AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
+          "kid": "8ec2e6248abe2e10e16e439c9b85ffd8",
+          "key": "f121b015c2a5197828355fb6a874c297"
+        }
+      ]
+    },
+    {
+      "event_name": "Elche vs Sevilla",
+      "Category": "Football",
+      "status": "upcoming",
+      "start_time": "2026-12-12 08:00:00",
+      "eventInfo": {
+        "eventName": "MATCHDAY 16 - LaLiga 2026/27",
+        "teamA": "Elche",
+        "teamB": "Sevilla",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2846/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796982252540x302.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-elche-vs-sevilla-1211",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "International League T20",
       "Category": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "start_time": "2026-12-11 20:00:00 IST",
       "eventInfo": {
         "eventName": "International League T20",
@@ -107,9 +307,9 @@
       "streams": [
         {
           "channel_name": "WILLOW - AQ",
-          "stream_url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4wfzb2hia8/out/v1/e879cae27d71418da8f46857e6220011/cenc.mpd",
-          "kid": "2364d475692d81900751f625bc5341b1",
-          "key": "95552c18957e5ceaae4189f2517118fd"
+          "stream_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xggmfctqgb/out/v1/4d1fafeb73e24a0d9100ad138e334849/cenc.mpd",
+          "kid": "82a46f6536f59365e3447250bd61380a",
+          "key": "395428dbd3e95aef365720eab2f0ed50"
         },
         {
           "channel_name": "TNT SPORTS AQ",
@@ -130,6 +330,12 @@
           "key": ""
         },
         {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
           "channel_name": "ZEE ZEST IN",
           "stream_url": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd",
           "kid": "ffa2f9e64ca542f9a13f6ebc11292468",
@@ -143,7 +349,7 @@
         },
         {
           "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251073_english_hls_73d193f75482488_1ta-di_h264/index.m3u8",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251074_english_hls_1710677e6810476_1ta-di_h264/index.m3u8",
           "kid": "",
           "key": ""
         }
@@ -184,14 +390,176 @@
       ]
     },
     {
-      "event_name": "Minnesota Vikings vs New England Patriots",
-      "Category": "American-football",
+      "event_name": "1. FC Magdeburg vs 1. FC Nürnberg",
+      "Category": "Football",
       "status": "live",
-      "start_time": "2026-12-11T01:15:00.000Z",
+      "start_time": "2026-12-11 23:00:00 IST",
       "eventInfo": {
-        "eventName": "Minnesota Vikings vs New England Patriots",
-        "teamA": "Minnesota Vikings",
-        "teamB": "New England Patriots",
+        "eventName": "1. FC Magdeburg vs 1. FC Nürnberg",
+        "teamA": "1. FC Magdeburg",
+        "teamB": "1. FC Nürnberg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2591/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2523/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "beIN ENGLISH - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "kid": "0b42be2664d7e811d04f3e504e0924c5",
+          "key": "ae24090123b8c72ac5404dc152847cb8"
+        }
+      ]
+    },
+    {
+      "event_name": "Arminia Bielefeld vs 1. FC Kaiserslautern",
+      "Category": "Football",
+      "status": "live",
+      "start_time": "2026-12-11 23:00:00 IST",
+      "eventInfo": {
+        "eventName": "Arminia Bielefeld vs 1. FC Kaiserslautern",
+        "teamA": "Arminia Bielefeld",
+        "teamB": "1. FC Kaiserslautern",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2540/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "BEIN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "kid": "7995c724a13748ed970840a8ab5bb9b3",
+          "key": "67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "SKY TOP EVENT DE AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "kid": "368bd4ebe301406897324bc777650411",
+          "key": "69d27c2c2b7de927d67aacc973259901"
+        }
+      ]
+    },
+    {
+      "event_name": "AJ Auxerre vs Toulouse",
+      "Category": "Football",
+      "status": "upcoming",
+      "start_time": "2026-12-12 01:15:00 IST",
+      "eventInfo": {
+        "eventName": "AJ Auxerre vs Toulouse",
+        "teamA": "AJ Auxerre",
+        "teamB": "Toulouse",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1646/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1681/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-aj-auxerre-vs-toulouse-1211",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Udinese vs Frosinone",
+      "Category": "Football",
+      "status": "upcoming",
+      "start_time": "2026-12-12 01:15:00 IST",
+      "eventInfo": {
+        "eventName": "Udinese vs Frosinone",
+        "teamA": "Udinese",
+        "teamB": "Frosinone",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2695/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2801/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-udinese-vs-frosinone-1211",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Bolton Wanderers vs Wrexham",
+      "Category": "Football",
+      "status": "upcoming",
+      "start_time": "2026-12-12 01:30:00 IST",
+      "eventInfo": {
+        "eventName": "Bolton Wanderers vs Wrexham",
+        "teamA": "Bolton Wanderers",
+        "teamB": "Wrexham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/64/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-bolton-wanderers-vs-wrexham-1211",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Al-Kholood vs Al-Hilal",
+      "Category": "Football",
+      "status": "live",
+      "start_time": "2026-12-11 20:20:00 IST",
+      "eventInfo": {
+        "eventName": "Al-Kholood vs Al-Hilal",
+        "teamA": "Al-Kholood",
+        "teamB": "Al-Hilal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/269199/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gzkomejr5w/out/v1/e7ccde992da64a4491b68c840f540e56/cenc.mpd",
+          "kid": "9472e32594dd94354eafff2f13490aca",
+          "key": "887a7258c51d93c30b3a882ea4293ba0"
+        },
+        {
+          "channel_name": "FOX SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+          "kid": "09453ce820d65fbc675de3185f9e454c",
+          "key": "98cff9600995fa381c76fdacf3c7edae"
+        },
+        {
+          "channel_name": "FOX DEPORTES ES - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "kid": "d1a163914db8ffad2c3e94f979896a0d",
+          "key": "9728800a3959aafdd5b0bcfbf3768811"
+        },
+        {
+          "channel_name": "SPORTDIGITAL FUSSBALL AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "kid": "0ad4080cdff8c60b1233b22087f0b340",
+          "key": "285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Academico de Viseu vs Arouca",
+      "Category": "Football",
+      "status": "upcoming",
+      "start_time": "2026-12-11T20:15:00.000Z",
+      "eventInfo": {
+        "eventName": "Academico de Viseu vs Arouca",
+        "teamA": "Academico de Viseu",
+        "teamB": "Arouca",
         "teamAFlag": "",
         "teamBFlag": "",
         "logo": ""
@@ -199,21 +567,21 @@
       "streams": [
         {
           "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-minnesota-vikings-vs-new-england-patriots-1211",
+          "stream_url": "https://trendy48.site/embed/m-academico-de-viseu-vs-arouca-1211",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "Chicago Bulls vs Orlando Magic",
-      "Category": "Basketball",
+      "event_name": "Corum FK vs Amed SFK",
+      "Category": "Football",
       "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
+      "start_time": "2026-12-11T17:00:00.000Z",
       "eventInfo": {
-        "eventName": "Chicago Bulls vs Orlando Magic",
-        "teamA": "Chicago Bulls",
-        "teamB": "Orlando Magic",
+        "eventName": "Corum FK vs Amed SFK",
+        "teamA": "Corum FK",
+        "teamB": "Amed SFK",
         "teamAFlag": "",
         "teamBFlag": "",
         "logo": ""
@@ -221,175 +589,21 @@
       "streams": [
         {
           "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-chicago-bulls-vs-orlando-magic-1211",
+          "stream_url": "https://trendy48.site/embed/m-corum-fk-vs-amed-sfk-1211",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "Indiana Pacers vs Washington Wizards",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Indiana Pacers vs Washington Wizards",
-        "teamA": "Indiana Pacers",
-        "teamB": "Washington Wizards",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-indiana-pacers-vs-washington-wizards-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "New York Knicks vs Charlotte Hornets",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
-      "eventInfo": {
-        "eventName": "New York Knicks vs Charlotte Hornets",
-        "teamA": "New York Knicks",
-        "teamB": "Charlotte Hornets",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-new-york-knicks-vs-charlotte-hornets-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Detroit Pistons vs Philadelphia 76ers",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Detroit Pistons vs Philadelphia 76ers",
-        "teamA": "Detroit Pistons",
-        "teamB": "Philadelphia 76ers",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-detroit-pistons-vs-philadelphia-76ers-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Cleveland Cavaliers vs Miami Heat",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "2026-12-11T00:30:00.000Z",
-      "eventInfo": {
-        "eventName": "Cleveland Cavaliers vs Miami Heat",
-        "teamA": "Cleveland Cavaliers",
-        "teamB": "Miami Heat",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-cleveland-cavaliers-vs-miami-heat-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "New Orleans Pelicans vs Brooklyn Nets",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "2026-12-11T00:30:00.000Z",
-      "eventInfo": {
-        "eventName": "New Orleans Pelicans vs Brooklyn Nets",
-        "teamA": "New Orleans Pelicans",
-        "teamB": "Brooklyn Nets",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-new-orleans-pelicans-vs-brooklyn-nets-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Toronto Raptors vs Milwaukee Bucks",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "2026-12-11T01:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Toronto Raptors vs Milwaukee Bucks",
-        "teamA": "Toronto Raptors",
-        "teamB": "Milwaukee Bucks",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-toronto-raptors-vs-milwaukee-bucks-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Portland Trail Blazers vs Dallas Mavericks",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "2026-12-11T01:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Portland Trail Blazers vs Dallas Mavericks",
-        "teamA": "Portland Trail Blazers",
-        "teamB": "Dallas Mavericks",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-portland-trail-blazers-vs-dallas-mavericks-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Oklahoma City Thunder vs Phoenix Suns",
+      "event_name": "San Antonio Spurs vs Boston Celtics",
       "Category": "Basketball",
       "status": "upcoming",
-      "start_time": "2026-12-11T02:00:00.000Z",
+      "start_time": "2026-12-12T01:00:00.000Z",
       "eventInfo": {
-        "eventName": "Oklahoma City Thunder vs Phoenix Suns",
-        "teamA": "Oklahoma City Thunder",
-        "teamB": "Phoenix Suns",
+        "eventName": "San Antonio Spurs vs Boston Celtics",
+        "teamA": "San Antonio Spurs",
+        "teamB": "Boston Celtics",
         "teamAFlag": "",
         "teamBFlag": "",
         "logo": ""
@@ -397,21 +611,21 @@
       "streams": [
         {
           "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-oklahoma-city-thunder-vs-phoenix-suns-1211",
+          "stream_url": "https://trendy48.site/embed/m-san-antonio-spurs-vs-boston-celtics-1212",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "Denver Nuggets vs Golden State Warriors",
+      "event_name": "Tennessee Volunteers vs Purdue Boilermakers",
       "Category": "Basketball",
       "status": "upcoming",
-      "start_time": "2026-12-11T03:00:00.000Z",
+      "start_time": "2026-12-12T01:00:00.000Z",
       "eventInfo": {
-        "eventName": "Denver Nuggets vs Golden State Warriors",
-        "teamA": "Denver Nuggets",
-        "teamB": "Golden State Warriors",
+        "eventName": "Tennessee Volunteers vs Purdue Boilermakers",
+        "teamA": "Tennessee Volunteers",
+        "teamB": "Purdue Boilermakers",
         "teamAFlag": "",
         "teamBFlag": "",
         "logo": ""
@@ -419,131 +633,21 @@
       "streams": [
         {
           "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-denver-nuggets-vs-golden-state-warriors-1211",
+          "stream_url": "https://trendy48.site/embed/m-tennessee-volunteers-vs-purdue-boilermakers-1212",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "Minnesota Timberwolves vs Sacramento Kings",
-      "Category": "Basketball",
-      "status": "upcoming",
-      "start_time": "2026-12-11T03:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Minnesota Timberwolves vs Sacramento Kings",
-        "teamA": "Minnesota Timberwolves",
-        "teamB": "Sacramento Kings",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-minnesota-timberwolves-vs-sacramento-kings-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Utah Jazz vs Los Angeles Lakers",
-      "Category": "Basketball",
-      "status": "upcoming",
-      "start_time": "2026-12-11T03:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Utah Jazz vs Los Angeles Lakers",
-        "teamA": "Utah Jazz",
-        "teamB": "Los Angeles Lakers",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-utah-jazz-vs-los-angeles-lakers-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Houston Rockets vs LA Clippers",
-      "Category": "Basketball",
-      "status": "upcoming",
-      "start_time": "2026-12-11T03:30:00.000Z",
-      "eventInfo": {
-        "eventName": "Houston Rockets vs LA Clippers",
-        "teamA": "Houston Rockets",
-        "teamB": "LA Clippers",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-houston-rockets-vs-la-clippers-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Anaheim Ducks vs Montreal Canadiens",
+      "event_name": "Calgary Flames vs Philadelphia Flyers",
       "Category": "Hockey",
-      "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
+      "status": "upcoming",
+      "start_time": "2026-12-12T00:00:00.000Z",
       "eventInfo": {
-        "eventName": "Anaheim Ducks vs Montreal Canadiens",
-        "teamA": "Anaheim Ducks",
-        "teamB": "Montreal Canadiens",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-anaheim-ducks-vs-montreal-canadiens-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Boston Bruins vs Tampa Bay Lightning",
-      "Category": "Hockey",
-      "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Boston Bruins vs Tampa Bay Lightning",
-        "teamA": "Boston Bruins",
-        "teamB": "Tampa Bay Lightning",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-boston-bruins-vs-tampa-bay-lightning-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Calgary Flames vs New York Islanders",
-      "Category": "Hockey",
-      "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Calgary Flames vs New York Islanders",
+        "eventName": "Calgary Flames vs Philadelphia Flyers",
         "teamA": "Calgary Flames",
-        "teamB": "New York Islanders",
+        "teamB": "Philadelphia Flyers",
         "teamAFlag": "",
         "teamBFlag": "",
         "logo": ""
@@ -551,131 +655,21 @@
       "streams": [
         {
           "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-calgary-flames-vs-new-york-islanders-1211",
+          "stream_url": "https://trendy48.site/embed/m-calgary-flames-vs-philadelphia-flyers-1212",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "Chicago Blackhawks vs Winnipeg Jets",
-      "Category": "Hockey",
-      "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Chicago Blackhawks vs Winnipeg Jets",
-        "teamA": "Chicago Blackhawks",
-        "teamB": "Winnipeg Jets",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-chicago-blackhawks-vs-winnipeg-jets-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Edmonton Oilers vs Buffalo Sabres",
-      "Category": "Hockey",
-      "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Edmonton Oilers vs Buffalo Sabres",
-        "teamA": "Edmonton Oilers",
-        "teamB": "Buffalo Sabres",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-edmonton-oilers-vs-buffalo-sabres-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Minnesota Wild vs Columbus Blue Jackets",
-      "Category": "Hockey",
-      "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Minnesota Wild vs Columbus Blue Jackets",
-        "teamA": "Minnesota Wild",
-        "teamB": "Columbus Blue Jackets",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-minnesota-wild-vs-columbus-blue-jackets-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Pittsburgh Penguins vs Florida Panthers",
-      "Category": "Hockey",
-      "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Pittsburgh Penguins vs Florida Panthers",
-        "teamA": "Pittsburgh Penguins",
-        "teamB": "Florida Panthers",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-pittsburgh-penguins-vs-florida-panthers-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Vegas Golden Knights vs Ottawa Senators",
-      "Category": "Hockey",
-      "status": "live",
-      "start_time": "2026-12-11T00:00:00.000Z",
-      "eventInfo": {
-        "eventName": "Vegas Golden Knights vs Ottawa Senators",
-        "teamA": "Vegas Golden Knights",
-        "teamB": "Ottawa Senators",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-vegas-golden-knights-vs-ottawa-senators-1211",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Nashville Predators vs Vancouver Canucks",
+      "event_name": "New York Islanders vs Carolina Hurricanes",
       "Category": "Hockey",
       "status": "upcoming",
-      "start_time": "2026-12-11T02:00:00.000Z",
+      "start_time": "2026-12-12T00:00:00.000Z",
       "eventInfo": {
-        "eventName": "Nashville Predators vs Vancouver Canucks",
-        "teamA": "Nashville Predators",
-        "teamB": "Vancouver Canucks",
+        "eventName": "New York Islanders vs Carolina Hurricanes",
+        "teamA": "New York Islanders",
+        "teamB": "Carolina Hurricanes",
         "teamAFlag": "",
         "teamBFlag": "",
         "logo": ""
@@ -683,21 +677,21 @@
       "streams": [
         {
           "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-nashville-predators-vs-vancouver-canucks-1211",
+          "stream_url": "https://trendy48.site/embed/m-new-york-islanders-vs-carolina-hurricanes-1212",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "St. Louis Blues vs Utah Mammoth",
+      "event_name": "New York Rangers vs Detroit Red Wings",
       "Category": "Hockey",
       "status": "upcoming",
-      "start_time": "2026-12-11T02:00:00.000Z",
+      "start_time": "2026-12-12T00:00:00.000Z",
       "eventInfo": {
-        "eventName": "St. Louis Blues vs Utah Mammoth",
-        "teamA": "St. Louis Blues",
-        "teamB": "Utah Mammoth",
+        "eventName": "New York Rangers vs Detroit Red Wings",
+        "teamA": "New York Rangers",
+        "teamB": "Detroit Red Wings",
         "teamAFlag": "",
         "teamBFlag": "",
         "logo": ""
@@ -705,21 +699,21 @@
       "streams": [
         {
           "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-st-louis-blues-vs-utah-mammoth-1211",
+          "stream_url": "https://trendy48.site/embed/m-new-york-rangers-vs-detroit-red-wings-1212",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "Washington Capitals vs Seattle Kraken",
+      "event_name": "Los Angeles Kings vs San Jose Sharks",
       "Category": "Hockey",
       "status": "upcoming",
-      "start_time": "2026-12-11T02:30:00.000Z",
+      "start_time": "2026-12-12T03:00:00.000Z",
       "eventInfo": {
-        "eventName": "Washington Capitals vs Seattle Kraken",
-        "teamA": "Washington Capitals",
-        "teamB": "Seattle Kraken",
+        "eventName": "Los Angeles Kings vs San Jose Sharks",
+        "teamA": "Los Angeles Kings",
+        "teamB": "San Jose Sharks",
         "teamAFlag": "",
         "teamBFlag": "",
         "logo": ""
@@ -727,7 +721,51 @@
       "streams": [
         {
           "channel_name": "MANUAL",
-          "stream_url": "https://trendy48.site/embed/m-washington-capitals-vs-seattle-kraken-1211",
+          "stream_url": "https://trendy48.site/embed/m-los-angeles-kings-vs-san-jose-sharks-1212",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Tyson Fury vs Anthony Joshua",
+      "Category": "Boxing",
+      "status": "upcoming",
+      "start_time": "2026-12-11T20:00:00.000Z",
+      "eventInfo": {
+        "eventName": "Tyson Fury vs Anthony Joshua",
+        "teamA": "Tyson Fury",
+        "teamB": "Anthony Joshua",
+        "teamAFlag": "",
+        "teamBFlag": "",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-tyson-fury-vs-anthony-joshua-1211",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "WWE Friday Night SmackDown",
+      "Category": "Wwe",
+      "status": "upcoming",
+      "start_time": "2026-12-12T01:00:00.000Z",
+      "eventInfo": {
+        "eventName": "WWE Friday Night SmackDown",
+        "teamA": "WWE Friday Night SmackDown",
+        "teamB": "",
+        "teamAFlag": "",
+        "teamBFlag": "",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "MANUAL",
+          "stream_url": "https://trendy48.site/embed/m-wwe-friday-night-smackdown-1212",
           "kid": "",
           "key": ""
         }
