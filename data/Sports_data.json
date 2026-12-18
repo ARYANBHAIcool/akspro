@@ -1,9 +1,9 @@
 {
   "name": "AryanStreams Master Sports Feed",
   "owner": "AryanStreams Global",
-  "last_update_time": "1:57:22 AM 18/12/2026",
-  "total_matches": 34,
-  "live_match": 12,
+  "last_update_time": "7:54:07 AM 18/12/2026",
+  "total_matches": 29,
+  "live_match": 11,
   "matches": [
     {
       "event_name": "AUS vs NZ",
@@ -70,132 +70,98 @@
       ]
     },
     {
-      "event_name": "NZ-W vs BAN-W",
+      "event_name": "SL-W vs AUS-W",
       "Category": "Cricket",
       "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "One Day International Women",
-        "teamA": "NZ-W",
-        "teamB": "BAN-W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-          "key": "643e5474d9edd87c7d9091c8c97994ca"
-        }
-      ]
-    },
-    {
-      "event_name": "WI-W vs PAK-W",
-      "Category": "Cricket",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "One Day International Women",
-        "teamA": "WI-W",
-        "teamB": "PAK-W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
+        "teamA": "SL-W",
+        "teamB": "AUS-W",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
         "logo": ""
       },
       "streams": [
         {
           "channel_name": "FANCODE FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "kid": "59410808ba6e9198106152d447b84b3b",
-          "key": "06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "channel_name": "FANCODE2 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "TNT SPORTS 3",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-          "key": "643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8",
+          "stream_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "76ers vs Maverick",
-      "Category": "Basketball",
+      "event_name": "STA vs STR",
+      "Category": "Cricket",
       "status": "live",
       "start_time": "",
       "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "76ers",
-        "teamB": "Mavericks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3420/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "eventName": "Big Bash League",
+        "teamA": "STA",
+        "teamB": "STR",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
         "logo": ""
       },
       "streams": [
         {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62832/load-playlist.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "NBA LIVE HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62839/load-playlist.m3u8",
+          "channel_name": "Link 1",
+          "stream_url": "https://no_link.m3u8",
           "kid": "",
           "key": ""
         }
       ]
     },
     {
-      "event_name": "Chargers vs 49er",
-      "Category": "American football",
+      "event_name": "U19 Asia Cup",
+      "Category": "Cricket",
       "status": "live",
       "start_time": "",
       "eventInfo": {
-        "eventName": "NFL",
-        "teamA": "Chargers",
-        "teamB": "49ers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+        "eventName": "Women's U19 Asia Cup",
+        "teamA": "U19 Asia Cup",
+        "teamB": "U19 Asia Cup",
+        "teamAFlag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
+        "teamBFlag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
         "logo": ""
       },
       "streams": [
         {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d"
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd",
+          "kid": "70328959c4ac088a63bfe5778d130055",
+          "key": "5aca5003d7a0a56e1cdcf140d8c9ff6c"
         },
         {
-          "channel_name": "TSN SPORTS 3 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "kid": "d3250252765347a0c2603c6cb4869f8c",
-          "key": "0c19319460da7e9ed816db46ce839b37"
+          "channel_name": "STARZPLAY FHD",
+          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "kid": "0ae4f162eec3e6f2b580a5bf0f4a64d4",
+          "key": "03483335db81cba5bbcf51b6d31196d9"
         },
         {
-          "channel_name": "SKY TOP EVENT FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "kid": "368bd4ebe301406897324bc777650411",
-          "key": "69d27c2c2b7de927d67aacc973259901"
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd",
+          "kid": "70328959c4ac088a63bfe5778d130055",
+          "key": "5aca5003d7a0a56e1cdcf140d8c9ff6c"
         },
         {
-          "channel_name": "SporTV BR FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-          "kid": "51c0ef23b17297e5c01cd7f36dd0a6ce",
-          "key": "8823f713ba6fdb9bbe0a2ad82d309a4b"
+          "channel_name": "SonyLiv (Asia)",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/criclive1812/ENG/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://spchx.bondsplive.site/167590/logosp.webp",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -234,102 +200,6 @@
       ]
     },
     {
-      "event_name": "Nuggets vs Hawk",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Nuggets",
-        "teamB": "Hawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "kid": "85b277daf5aae05833fe43a68f587968",
-          "key": "d52d7e9bc0bcd98787efd547ac91eca0"
-        }
-      ]
-    },
-    {
-      "event_name": "Pacers vs Trail Blazer",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Pacers",
-        "teamB": "Trail Blazers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "5 STARS HD",
-          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "NBA HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62833/load-playlist.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "New Zealand Women Vs Bangladesh Women",
-      "Category": "Cricket",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Twenty20 International Women",
-        "teamA": "New Zealand Women",
-        "teamB": "Bangladesh Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "SonyLiv",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "PRIME VIDEO - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dlacdoyvs3/out/v1/620bd7b7c08f48d3a257c23b46572d8c/cenc.mpd",
-          "kid": "777ad30d13c686df928959d8ddb43bec",
-          "key": "95a1dc7e7b3fac80d5a85b8078a58e41"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-          "key": "643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "channel_name": "SonyLiv",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
       "event_name": "Australia Vs New Zealand",
       "Category": "Cricket",
       "status": "live",
@@ -345,9 +215,9 @@
       "streams": [
         {
           "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd",
-          "kid": "f7d9238af20705fcead5886c3ff817ca",
-          "key": "b532be1d037318c83f4345f7fd977645"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
+          "kid": "3d07e735c2ea970845ce5b2744101f7e",
+          "key": "a6f7732c2dc46b828f137621c72b0158"
         },
         {
           "channel_name": "TNT SPORTS - AQ",
@@ -363,9 +233,9 @@
         },
         {
           "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd",
-          "kid": "f7d9238af20705fcead5886c3ff817ca",
-          "key": "b532be1d037318c83f4345f7fd977645"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
+          "kid": "3d07e735c2ea970845ce5b2744101f7e",
+          "key": "a6f7732c2dc46b828f137621c72b0158"
         },
         {
           "channel_name": "TAPMAD - AQ",
@@ -384,58 +254,74 @@
           "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
           "kid": "",
           "key": ""
-        },
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-          "kid": "3d07e735c2ea970845ce5b2744101f7e",
-          "key": "a6f7732c2dc46b828f137621c72b0158"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-          "kid": "3d07e735c2ea970845ce5b2744101f7e",
-          "key": "a6f7732c2dc46b828f137621c72b0158"
         }
       ]
     },
     {
-      "event_name": "Los Angeles Chargers Vs San Francisco 49ers",
-      "Category": "American football",
+      "event_name": "Sri Lanka Women Vs Australia Women",
+      "Category": "Cricket",
       "status": "live",
       "start_time": "",
       "eventInfo": {
-        "eventName": "NFL",
-        "teamA": "Los Angeles Chargers",
-        "teamB": "San Francisco 49ers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
-        "logo": ""
+        "eventName": "One Day International Women",
+        "teamA": "Sri Lanka Women",
+        "teamB": "Australia Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark"
       },
       "streams": [
         {
-          "channel_name": "TSN SPORTS 1 - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d"
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47"
         },
         {
-          "channel_name": "TSN SPORTS 3 - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "kid": "d3250252765347a0c2603c6cb4869f8c",
-          "key": "0c19319460da7e9ed816db46ce839b37"
+          "channel_name": "FANCODE - IN",
+          "stream_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Asia Cup",
+      "Category": "Cricket",
+      "status": "live",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Women's U19 Asia Cup",
+        "teamA": "Asia Cup",
+        "teamB": "Asia Cup",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd",
+          "kid": "70328959c4ac088a63bfe5778d130055",
+          "key": "5aca5003d7a0a56e1cdcf140d8c9ff6c"
         },
         {
-          "channel_name": "SKY TOP EVENT - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dg9oi3org7/out/v1/e75b690762ba4c4ca72bf30703a4473e/cenc.mpd?",
-          "kid": "368bd4ebe301406897324bc777650411",
-          "key": "69d27c2c2b7de927d67aacc973259901"
+          "channel_name": "STARZPLAY - AQ",
+          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+          "kid": "0ae4f162eec3e6f2b580a5bf0f4a64d4",
+          "key": "03483335db81cba5bbcf51b6d31196d9"
         },
         {
-          "channel_name": "SporTV BR - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-          "kid": "51c0ef23b17297e5c01cd7f36dd0a6ce",
-          "key": "8823f713ba6fdb9bbe0a2ad82d309a4b"
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd",
+          "kid": "70328959c4ac088a63bfe5778d130055",
+          "key": "5aca5003d7a0a56e1cdcf140d8c9ff6c"
+        },
+        {
+          "channel_name": "SonyLiv",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/criclive1812/ENG/master.m3u8",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -680,50 +566,6 @@
       ]
     },
     {
-      "event_name": "SL-W vs AUS-W",
-      "Category": "Cricket",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "One Day International Women",
-        "teamA": "SL-W",
-        "teamB": "AUS-W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "STA vs STR",
-      "Category": "Cricket",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Big Bash League",
-        "teamA": "STA",
-        "teamB": "STR",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
       "event_name": "THU vs SIX",
       "Category": "Cricket",
       "status": "UPCOMING",
@@ -740,58 +582,6 @@
         {
           "channel_name": "Link 1",
           "stream_url": "https://no_link.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "U19 Asia Cup",
-      "Category": "Cricket",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Women's U19 Asia Cup",
-        "teamA": "U19 Asia Cup",
-        "teamB": "U19 Asia Cup",
-        "teamAFlag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-        "teamBFlag": "https://i.postimg.cc/rs7nzTjp/20261211-111021.jpg",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd",
-          "kid": "f884ee8819dfda246b09f1b751ff1797",
-          "key": "4f25a404d1dc78e8fd1d7c8ffe685996"
-        },
-        {
-          "channel_name": "STARZPLAY FHD",
-          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "kid": "0ae4f162eec3e6f2b580a5bf0f4a64d4",
-          "key": "03483335db81cba5bbcf51b6d31196d9"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd",
-          "kid": "f884ee8819dfda246b09f1b751ff1797",
-          "key": "4f25a404d1dc78e8fd1d7c8ffe685996"
-        },
-        {
-          "channel_name": "SonyLiv (Asia)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://spchx.bondsplive.site/167590/logosp.webp",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
           "kid": "",
           "key": ""
         }
@@ -1268,62 +1058,68 @@
       ]
     },
     {
-      "event_name": "Sri Lanka Women Vs Australia Women",
+      "event_name": "South Africa Vs England",
       "Category": "Cricket",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
-        "eventName": "One Day International Women",
-        "teamA": "Sri Lanka Women",
-        "teamB": "Australia Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
-        "logo": "https://www.fancode.com/skillup-uploads/cms-media/SLvsAUSWeb.png"
+        "eventName": "Basil D'Oliveira Trophy",
+        "teamA": "South Africa",
+        "teamB": "England",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+        "logo": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png"
       },
       "streams": [
+        {
+          "channel_name": "Tapmad HD",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd",
+          "kid": "7b374b1e00ad0c1c18751a5579346068",
+          "key": "effba77a422c3797ea7100f9de347f69"
+        },
         {
           "channel_name": "FANCODE - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
           "kid": "59410808ba6e9198106152d447b84b3b",
           "key": "06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "kid": "",
+          "key": ""
         }
       ]
     },
     {
-      "event_name": "Asia Cup",
+      "event_name": "Melbourne Stars Vs Adelaide Strikers",
       "Category": "Cricket",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
-        "eventName": "Women's U19 Asia Cup",
-        "teamA": "Asia Cup",
-        "teamB": "Asia Cup",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10"
+        "eventName": "Big Bash League",
+        "teamA": "Melbourne Stars",
+        "teamB": "Adelaide Strikers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251271_53175_STA_STR_fc-web_1797403063195.jpg"
       },
       "streams": [
         {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d6zt2okqzg/out/v1/667a947d3c014535b5da31de7afcea61/cenc.mpd",
-          "kid": "d56f1a8deb6c90044c22adfc8efce24e",
-          "key": "69ea1bc6782dd56542d5b72f46795cb8"
+          "channel_name": "Tapmad HD",
+          "stream_url": "https://vodintlv2.in-maa-1.linodeobjects.com/bigbash2026mens/promo/master.m3u8",
+          "kid": "",
+          "key": ""
         },
         {
-          "channel_name": "STARZPLAY - AQ",
-          "stream_url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "kid": "0ae4f162eec3e6f2b580a5bf0f4a64d4",
-          "key": "03483335db81cba5bbcf51b6d31196d9"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/d6zt2okqzg/out/v1/667a947d3c014535b5da31de7afcea61/cenc.mpd",
-          "kid": "d56f1a8deb6c90044c22adfc8efce24e",
-          "key": "69ea1bc6782dd56542d5b72f46795cb8"
-        },
-        {
-          "channel_name": "SonyLiv",
-          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/criclive1612/ENG/master.m3u8",
+          "channel_name": "CRICFy LIVE",
+          "stream_url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
           "kid": "",
           "key": ""
         }
@@ -1434,22 +1230,56 @@
       ]
     },
     {
-      "event_name": "1st ODI",
+      "event_name": "New Zealand Women Vs Bangladesh Women",
+      "Category": "Cricket",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Twenty20 International Women",
+        "teamA": "New Zealand Women",
+        "teamB": "Bangladesh Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark"
+      },
+      "streams": [
+        {
+          "channel_name": "PRIME VIDEO - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dlacdoyvs3/out/v1/620bd7b7c08f48d3a257c23b46572d8c/cenc.mpd",
+          "kid": "777ad30d13c686df928959d8ddb43bec",
+          "key": "95a1dc7e7b3fac80d5a85b8078a58e41"
+        },
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
+          "key": "643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "channel_name": "SonyLiv",
+          "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Sri Lanka vs Pakistan - Semi-Final",
       "Category": "Cricket",
       "status": "live",
       "start_time": "",
       "eventInfo": {
-        "eventName": "Bangladesh Women's Tour of New Zealand 2026",
-        "teamA": "1st ODI",
-        "teamB": "",
+        "eventName": "DP World Women's U19 Asia Cup 2026",
+        "teamA": "Sri Lanka",
+        "teamB": "Pakistan - Semi-Final",
         "teamAFlag": "",
         "teamBFlag": "",
-        "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg"
+        "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031216/1797492194396749_AWCU19_18Dec_SF_SL_vs_PAK_live_landscape_thumb.jpg"
       },
       "streams": [
         {
           "channel_name": "Sony Sports Ten 5 (ENG)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797598384~acl=/*~id=33271674690975397732733359523492~hmac=759bd5fc4677b776d576d3c19248f0db1dfcd0cd6c9cf1efedea1894a52893d2",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2105080/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797620211~acl=/*~id=09551378368284195425421020862864~hmac=4bf0e46bc3eed2c3a194047b54b88b16f15d48157e6f91e4faf457295b657309",
           "kid": "",
           "key": ""
         }
