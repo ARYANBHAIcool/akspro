@@ -1,9 +1,9 @@
 {
   "name": "AryanStreams Master Sports Feed",
   "owner": "AryanStreams Global",
-  "last_update_time": "12:30:09 AM 20/12/2026",
-  "total_matches": 58,
-  "live_match": 13,
+  "last_update_time": "5:33:58 AM 20/12/2026",
+  "total_matches": 46,
+  "live_match": 5,
   "matches": [
     {
       "event_name": "AUS vs NZ",
@@ -21,9 +21,9 @@
       "streams": [
         {
           "channel_name": "WILLOW FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "kid": "dd6b7c95942660017a3526f38b51bc37",
-          "key": "f7078d656d33eeecd320352259966ebc"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
+          "kid": "76463fd75b8d08b81c383d2d0edc6734",
+          "key": "d372a1ed6e756d97011056fff102f251"
         },
         {
           "channel_name": "TNT SPORTS FHD",
@@ -39,9 +39,9 @@
         },
         {
           "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "kid": "dd6b7c95942660017a3526f38b51bc37",
-          "key": "f7078d656d33eeecd320352259966ebc"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
+          "kid": "76463fd75b8d08b81c383d2d0edc6734",
+          "key": "d372a1ed6e756d97011056fff102f251"
         },
         {
           "channel_name": "TAPMAD FHD",
@@ -70,16 +70,38 @@
       ]
     },
     {
-      "event_name": "Eagles vs Seahawk",
+      "event_name": "SL-W vs AUS-W",
+      "Category": "Cricket",
+      "status": "live",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "One Day International Women",
+        "teamA": "SL-W",
+        "teamB": "AUS-W",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "FANCODE FHD",
+          "stream_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Bills vs Bear",
       "Category": "American football",
       "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "NFL",
-        "teamA": "Eagles",
-        "teamB": "Seahawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4430/image",
+        "teamA": "Bills",
+        "teamB": "Bears",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
         "logo": ""
       },
       "streams": [
@@ -96,30 +118,38 @@
           "key": "0c19319460da7e9ed816db46ce839b37"
         },
         {
+          "channel_name": "TSN SPORTS 5 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "kid": "385ceb9714b75e0cef61254f80b31002",
+          "key": "18dce92a2891fee68d21ede5173230f8"
+        },
+        {
           "channel_name": "SKY SPORTS MIX FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
           "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
           "key": "a883237ef30932b731f71aa59a0805c0"
-        }
-      ]
-    },
-    {
-      "event_name": "Ferris State Bulldogs vs Harding Bison",
-      "Category": "American football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NCAA Division II National Championship",
-        "teamA": "Ferris State Bulldogs",
-        "teamB": "Harding Bisons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/453697/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/453649/image",
-        "logo": ""
-      },
-      "streams": [
+        },
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
+          "channel_name": "NFL HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63001/load-playlist.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "NFL (S-2)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63000/load-playlist.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "NFL (S-3)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63002/load-playlist.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "NFL (S-4)",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63006/load-playlist.m3u8",
           "kid": "",
           "key": ""
         }
@@ -160,190 +190,60 @@
       ]
     },
     {
-      "event_name": "Hawks vs Magic",
-      "Category": "Basketball",
+      "event_name": "Australia Vs New Zealand",
+      "Category": "Cricket",
       "status": "live",
       "start_time": "",
       "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Hawks",
-        "teamB": "Magic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-        "logo": ""
+        "eventName": "Trans-Tasman Trophy",
+        "teamA": "Australia",
+        "teamB": "New Zealand",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg"
       },
       "streams": [
         {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Hornets vs Trail Blazer",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Hornets",
-        "teamB": "Trail Blazers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Mavericks vs Bull",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Mavericks",
-        "teamB": "Bulls",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Miami Hurricanes vs Texas Tech",
-      "Category": "American football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NCAA Division FBS",
-        "teamA": "Miami Hurricanes",
-        "teamB": "Texas Tech",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/47357/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4357/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TSN 2 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "kid": "85b277daf5aae05833fe43a68f587968",
-          "key": "d52d7e9bc0bcd98787efd547ac91eca0"
-        }
-      ]
-    },
-    {
-      "event_name": "Montana State vs Stephen F. Austin",
-      "Category": "American football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NCAA Division FCS",
-        "teamA": "Montana State",
-        "teamB": "Stephen F. Austin",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/327920/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/296525/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "South Dakota State vs South Dakota",
-      "Category": "American football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NCAA Division FCS",
-        "teamA": "South Dakota State",
-        "teamB": "South Dakota",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/85213/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/296519/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Texas vs Boise St",
-      "Category": "American football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NCAA Division FBS",
-        "teamA": "Texas",
-        "teamB": "Boise St",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4332/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4279/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TSN 2 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "kid": "85b277daf5aae05833fe43a68f587968",
-          "key": "d52d7e9bc0bcd98787efd547ac91eca0"
-        }
-      ]
-    },
-    {
-      "event_name": "Philadelphia Eagles Vs Seattle Seahawks",
-      "Category": "American football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NFL",
-        "teamA": "Philadelphia Eagles",
-        "teamB": "Seattle Seahawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4430/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS 1 - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d"
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
+          "kid": "76463fd75b8d08b81c383d2d0edc6734",
+          "key": "d372a1ed6e756d97011056fff102f251"
         },
         {
-          "channel_name": "TSN SPORTS 3 - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "kid": "d3250252765347a0c2603c6cb4869f8c",
-          "key": "0c19319460da7e9ed816db46ce839b37"
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "kid": "69a5aa835a061ce64a630d1046727e40",
+          "key": "d02feac8a999bd06bf4059bf33411749"
         },
         {
-          "channel_name": "SKY SPORTS MIX - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
-          "key": "a883237ef30932b731f71aa59a0805c0"
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+          "key": "f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "channel_name": "WILLOW - ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
+          "kid": "76463fd75b8d08b81c383d2d0edc6734",
+          "key": "d372a1ed6e756d97011056fff102f251"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -690,28 +590,6 @@
         {
           "channel_name": "Link 1",
           "stream_url": "https://no.link",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "SL-W vs AUS-W",
-      "Category": "Cricket",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "One Day International Women",
-        "teamA": "SL-W",
-        "teamB": "AUS-W",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "FANCODE FHD",
-          "stream_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8",
           "kid": "",
           "key": ""
         }
@@ -1226,46 +1104,6 @@
       ]
     },
     {
-      "event_name": "Bills vs Bear",
-      "Category": "American football",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NFL",
-        "teamA": "Bills",
-        "teamB": "Bears",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS 1 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN SPORTS 3 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "kid": "d3250252765347a0c2603c6cb4869f8c",
-          "key": "0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "TSN SPORTS 5 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "kid": "385ceb9714b75e0cef61254f80b31002",
-          "key": "18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "SKY SPORTS MIX FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
-          "key": "a883237ef30932b731f71aa59a0805c0"
-        }
-      ]
-    },
-    {
       "event_name": "Formula 1 Grand Prix",
       "Category": "Motorsport",
       "status": "UPCOMING",
@@ -1394,28 +1232,6 @@
         {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.50/hls/HHHHRAAA.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Nuggets vs Laker",
-      "Category": "Basketball",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Nuggets",
-        "teamB": "Lakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no_link.m3u8",
           "kid": "",
           "key": ""
         }
@@ -1666,92 +1482,6 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd",
           "kid": "a49085f8da5e65af1efff0edac830b1f",
           "key": "4659bc58a85c062e3fe0c039a446fe47"
-        }
-      ]
-    },
-    {
-      "event_name": "Australia Vs New Zealand",
-      "Category": "Cricket",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Trans-Tasman Trophy",
-        "teamA": "Australia",
-        "teamB": "New Zealand",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "kid": "dd6b7c95942660017a3526f38b51bc37",
-          "key": "f7078d656d33eeecd320352259966ebc"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "WILLOW - ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "kid": "dd6b7c95942660017a3526f38b51bc37",
-          "key": "f7078d656d33eeecd320352259966ebc"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Sri Lanka Women Vs Australia Women",
-      "Category": "Cricket",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "One Day International Women",
-        "teamA": "Sri Lanka Women",
-        "teamB": "Australia Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
-        "logo": "https://www.fancode.com/skillup-uploads/cms-media/SL-vs-AUS-Web.png"
-      },
-      "streams": [
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-          "key": "f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "channel_name": "FANCODE - IN",
-          "stream_url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO",
-          "kid": "",
-          "key": ""
         }
       ]
     },
