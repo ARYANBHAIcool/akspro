@@ -1,176 +1,14 @@
 {
   "name": "AryanStreams Master Sports Feed",
   "owner": "AryanStreams Global",
-  "last_update_time": "10:03:20 PM 25/12/2026",
-  "total_matches": 63,
-  "live_match": 3,
+  "last_update_time": "2:31:21 AM 26/12/2026",
+  "total_matches": 60,
+  "live_match": 4,
   "matches": [
-    {
-      "event_name": "Boston Celtics vs Miami Heat",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Boston Celtics",
-        "teamB": "Miami Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "kid": "abc5b2883121012850ebda05b528c5ec",
-          "key": "e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "channel_name": "TSN SPORTS 5 AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "kid": "385ceb9714b75e0cef61254f80b31002",
-          "key": "18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "SKY SPORTS MIX DE AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
-          "key": "a883237ef30932b731f71aa59a0805c0"
-        },
-        {
-          "channel_name": "SKY TOP EVENT DE AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "kid": "368bd4ebe301406897324bc777650411",
-          "key": "69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "channel_name": "NOVA SPORT CZ AQ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "kid": "11223344556677889900112233445566",
-          "key": "4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "NBA ABC AQ",
-          "stream_url": "https://digitalstream.nba.com/s/q/iq__3BPTdeyGa8xH81NxN2iZfZjDuGY6/rep/playout/default/hls-clear/playlist.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63399/load-playlist",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel31.flv",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Denver Broncos vs Buffalo Bills",
-      "Category": "American football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NFL",
-        "teamA": "Denver Broncos",
-        "teamB": "Buffalo Bills",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4418/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4414/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN SPORTS 3 AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "kid": "d3250252765347a0c2603c6cb4869f8c",
-          "key": "0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "SPORTCAST - AQ",
-          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63401/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63402/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SERVER 3 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63403/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SERVER 4 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63404/load-playlist-multi?&.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.50/hls/L000.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Los Angeles Lakers vs Philadelphia 76ers",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Los Angeles Lakers",
-        "teamB": "Philadelphia 76ers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "kid": "abc5b2883121012850ebda05b528c5ec",
-          "key": "e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "channel_name": "TSN SPORTS 5 AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "kid": "385ceb9714b75e0cef61254f80b31002",
-          "key": "18dce92a2891fee68d21ede5173230f8"
-        }
-      ]
-    },
     {
       "event_name": "Australia vs New Zealand",
       "Category": "Cricket",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "Trans-Tasman Trophy",
@@ -178,7 +16,7 @@
         "teamB": "New Zealand",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "logo": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png"
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932012540x302.jpg"
       },
       "streams": [
         {
@@ -216,13 +54,19 @@
           "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
           "kid": "",
           "key": ""
+        },
+        {
+          "channel_name": "Tapmad HD",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "kid": "",
+          "key": ""
         }
       ]
     },
     {
       "event_name": "WWE SmackDown LIVE",
       "Category": "WWE",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "Friday Night SmackDown",
@@ -286,7 +130,7 @@
     {
       "event_name": "Minnesota Timberwolves vs Oklahoma City Thunder",
       "Category": "Basketball",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "NBA",
@@ -299,7 +143,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://9.ftlly.com:443/disney5/mono.m3u8?token=1a69556056d5c4148b8a25e5f6773537c7236405-47-1798249510-1798231510",
+          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
           "kid": "",
           "key": ""
         },
@@ -314,7 +158,7 @@
     {
       "event_name": "Seattle Seahawks vs Los Angeles Rams",
       "Category": "American football",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "NFL",
@@ -379,7 +223,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=ac1aaca3df16918ce2c46c10e49292a1473c0d97-7b-1798275610-1798221610",
+          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
           "kid": "",
           "key": ""
         },
@@ -442,7 +286,7 @@
         "teamB": "Brisbane Heat",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251278_53175_SIX_HEA_fc-web_1797426127796.jpg"
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797931462540x302.jpg"
       },
       "streams": [
         {
@@ -512,7 +356,7 @@
         "teamB": "England",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-        "logo": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png"
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035141540x302.jpg"
       },
       "streams": [
         {
@@ -630,7 +474,7 @@
         "teamB": "Newcastle Jets",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/72926/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image",
-        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg"
+        "logo": ""
       },
       "streams": [
         {
@@ -658,7 +502,7 @@
         "teamB": "Melbourne Stars",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251279_53175_SCO_STA_fc-web_1797426126316.jpg"
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797931696540x302.jpg"
       },
       "streams": [
         {
@@ -847,7 +691,7 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=84ddfb431c6423da7e86457cb16e9f49e380555d-1f-1798282808-1798228808",
           "kid": "",
           "key": ""
         },
@@ -1107,7 +951,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "https://khala.futvivosk.com/global/disney7/index.m3u8?token=6bbec832d7591adc5babcca69fae0312fa5a454e-0a-1798282834-1798228834",
           "kid": "",
           "key": ""
         }
@@ -1173,7 +1017,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=f5ef49393b7fa9e6548a41df5f181ff514e6d070-6b-1798282820-1798228820",
           "kid": "",
           "key": ""
         }
@@ -1195,7 +1039,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=28137fb3471566ad4a6fcbd367d6d6bf3630a088-d2-1798282822-1798228822",
           "kid": "",
           "key": ""
         }
@@ -1217,7 +1061,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "https://khala.futvivosk.com/global/disney6/index.m3u8?token=c241a3351ef5f0cdbd1b48b1e0c0da6033de829b-64-1798282824-1798228824",
           "kid": "",
           "key": ""
         }
@@ -1239,7 +1083,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "https://khala.futvivosk.com/global/disney5/index.m3u8?token=ccac20a9ddb7e4bf2eac3f515fbbd9320782f0a5-f1-1798282822-1798228822",
           "kid": "",
           "key": ""
         }
@@ -1313,7 +1157,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "https://khala.futvivosk.com/global/disney8/index.m3u8?token=9d281b5dd6385004802fe0f615949d5ed5f1bd73-c8-1798282825-1798228825",
           "kid": "",
           "key": ""
         }
@@ -1335,7 +1179,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "https://khala.futvivosk.com/global/disney9/index.m3u8?token=95835301013c8c6757575f17c3150b8483d61a60-2f-1798282828-1798228828",
           "kid": "",
           "key": ""
         }
@@ -1542,7 +1386,7 @@
         "teamB": "Melbourne Renegades",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251280_53175_THU_REN_fc-web_1797426126310.jpg"
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797934566540x302.jpg"
       },
       "streams": [
         {
@@ -1653,7 +1497,7 @@
         },
         {
           "channel_name": "SD STREAM BK",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.41/hls/FRFRFR.m3u8",
           "kid": "",
           "key": ""
         }
