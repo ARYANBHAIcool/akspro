@@ -1,454 +1,14 @@
 {
   "name": "AryanStreams Master Sports Feed",
   "owner": "AryanStreams Global",
-  "last_update_time": "10:27:41 AM 29/12/2026",
-  "total_matches": 72,
-  "live_match": 7,
+  "last_update_time": "6:14:50 PM 29/12/2026",
+  "total_matches": 85,
+  "live_match": 5,
   "matches": [
-    {
-      "event_name": "D3 Trophy T20",
-      "Category": "Cricket",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "D3 Trophy T20 2026",
-        "teamA": "D3 Trophy T20",
-        "teamB": "D3 Trophy T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "T SPORTS - AQ",
-          "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "T SPORTS FHD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "South Africa vs England",
-      "Category": "Cricket",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Basil D'Oliveira Trophy",
-        "teamA": "South Africa",
-        "teamB": "England",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035141540x302.jpg"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
-          "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
-          "key": "ef8a6564b358704c6f79fd2c3f97de8e"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "kid": "59410808ba6e9198106152d447b84b3b",
-          "key": "06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "TAPMAD AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
-          "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
-          "key": "ef8a6564b358704c6f79fd2c3f97de8e"
-        },
-        {
-          "channel_name": "EUROSPORT EN AQ",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "A SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/55666.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Hobart Hurricanes vs Melbourne Stars",
-      "Category": "Cricket",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Big Bash League",
-        "teamA": "Hobart Hurricanes",
-        "teamB": "Melbourne Stars",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798013609540x302.jpg"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd",
-          "kid": "ff76a590837f6646fa150f3079b29c03",
-          "key": "baaba9f2a0840f84651126d249e0b342"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd",
-          "kid": "ff76a590837f6646fa150f3079b29c03",
-          "key": "baaba9f2a0840f84651126d249e0b342"
-        },
-        {
-          "channel_name": "EUROSPORT EN AQ",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SandBrix - HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/IBBB.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "FANCODE AQ (IND)",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251282_english_hls_643a1fad0875177_7ta-di_h264/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Melbourne Victory vs Wellington Phoenix",
-      "Category": "Football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "A-League Men",
-        "teamA": "Melbourne Victory",
-        "teamB": "Wellington Phoenix",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5970/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7568/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?",
-          "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-          "key": "643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel1.flv",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4249884_english_hls_02dbf665a899078_1ta-di_h264/index.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/JUJUJUA.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "United vs Khor Fakkan",
-      "Category": "Football",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "UAE Pro League",
-        "teamA": "United",
-        "teamB": "Khor Fakkan",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/477045/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/234227/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=1d52585e54ca3ef21996b33c0160564623fbb1e8-a0-1798554625-1798500625",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Al-Sharjah vs Al-Nasr Dubai",
-      "Category": "Football",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "UAE Pro League",
-        "teamA": "Al-Sharjah",
-        "teamB": "Al-Nasr Dubai",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34060/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/46332/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Hatta vs Shabab Al-Ahli Dubai",
-      "Category": "Football",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "UAE Pro League",
-        "teamA": "Hatta",
-        "teamB": "Shabab Al-Ahli Dubai",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/227791/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/264111/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Tala'ea El-Gaish vs Cleopatra FC",
-      "Category": "Football",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Egyptian Premier League",
-        "teamA": "Tala'ea El-Gaish",
-        "teamB": "Cleopatra FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43561/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/371622/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Wadi Degla vs Asyut Petroleum",
-      "Category": "Football",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Egyptian Premier League",
-        "teamA": "Wadi Degla",
-        "teamB": "Asyut Petroleum",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43568/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/270807/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Al-Wahda FC vs Al-Jazira",
-      "Category": "Football",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "UAE Pro League",
-        "teamA": "Al-Wahda FC",
-        "teamB": "Al-Jazira",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/264115/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/8090/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Khor Fakkan vs Al-Ittihad Kalba",
-      "Category": "Football",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "UAE Pro League",
-        "teamA": "Khor Fakkan",
-        "teamB": "Al-Ittihad Kalba",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/234227/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/55705/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Al-Ain vs Ajman",
-      "Category": "Football",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "UAE Pro League",
-        "teamA": "Al-Ain",
-        "teamB": "Ajman",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/37082/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/58687/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "South Africa Women vs India Women",
-      "Category": "Cricket",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Twenty20 International Women",
-        "teamA": "South Africa Women",
-        "teamB": "India Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Fenerbahçe Tarfin vs Panathinaikos BC",
-      "Category": "Basketball",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Euroleague",
-        "teamA": "Fenerbahçe Tarfin",
-        "teamB": "Panathinaikos BC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3514/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3508/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
     {
       "event_name": "Wrexham vs Blackburn Rovers",
       "Category": "Football",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "Championship",
@@ -461,7 +21,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=62eb491dec8b21f79c453ee40e4bc7e44c00094e-29-1798554623-1798500623",
+          "stream_url": "http://193.47.62.44/hls/Y999.m3u8",
           "kid": "",
           "key": ""
         }
@@ -470,7 +30,7 @@
     {
       "event_name": "ZED FC vs Smouha",
       "Category": "Football",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "Egyptian Premier League",
@@ -483,7 +43,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.41/hls/SLLLAAAQQQQAA.m3u8",
           "kid": "",
           "key": ""
         }
@@ -492,7 +52,7 @@
     {
       "event_name": "CD Tropezón vs Rayo Cantabria",
       "Category": "Football",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "Club Friendly Games",
@@ -505,7 +65,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "https://edge2.candyshop.st/live3/tv401953458/index.m3u8?st=zE6DhQeQ_Yc8SmIiCxfp8A&e=1798578006",
           "kid": "",
           "key": ""
         }
@@ -514,7 +74,7 @@
     {
       "event_name": "Modern Sport FC vs Al-Masry",
       "Category": "Football",
-      "status": "UPCOMING",
+      "status": "live",
       "start_time": "",
       "eventInfo": {
         "eventName": "Egyptian Premier League",
@@ -527,7 +87,29 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.41/hls/SLLLAAAQQQQA.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Switzerland U20 vs Czechia U20",
+      "Category": "Hockey",
+      "status": "live",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "World Junior Ice Hockey Championships",
+        "teamA": "Switzerland U20",
+        "teamB": "Czechia U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7689/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/39514/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.41/hls/FRRR.m3u8",
           "kid": "",
           "key": ""
         }
@@ -549,7 +131,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.41/hls/FRRRAA.m3u8",
           "kid": "",
           "key": ""
         }
@@ -571,7 +153,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.41/hls/FRRRAAAA.m3u8",
           "kid": "",
           "key": ""
         }
@@ -591,6 +173,34 @@
         "logo": ""
       },
       "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.41/hls/FRRRAAA.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "South Carolina Gamecocks vs East Carolina Pirates",
+      "Category": "American football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NCAA Division FBS",
+        "teamA": "South Carolina Gamecocks",
+        "teamB": "East Carolina Pirates",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4278/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4326/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "kid": "85b277daf5aae05833fe43a68f587968",
+          "key": "d52d7e9bc0bcd98787efd547ac91eca0"
+        },
         {
           "channel_name": "SM IPTV Live",
           "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
@@ -615,7 +225,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=c00c6613b48be0fce4b5bae491516bb57bfa05df-e2-1798554627-1798500627",
+          "stream_url": "https://93.domhsd.com:443/foxone2/mono.m3u8?token=8453052be220a5439e6e3ba9064cde063fd3e688-a2-1798584305-1798566305",
           "kid": "",
           "key": ""
         }
@@ -637,7 +247,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=392d50279f9042a02a9fbca26e2b221b5a5bd32e-ec-1798554630-1798500630",
+          "stream_url": "https://khala.futvivosk.com:443/disney2/mono.m3u8?token=90394753f93130ff47c027ef6d0f19f0ce4d6aa7-12-1798584305-1798566305",
           "kid": "",
           "key": ""
         }
@@ -681,7 +291,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.44/hls/Y999A.m3u8",
           "kid": "",
           "key": ""
         }
@@ -703,7 +313,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.59/hls/B666A.m3u8",
           "kid": "",
           "key": ""
         }
@@ -725,7 +335,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.59/hls/B666.m3u8",
           "kid": "",
           "key": ""
         }
@@ -747,7 +357,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.50/hls/J222.m3u8",
           "kid": "",
           "key": ""
         }
@@ -769,7 +379,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.55/hls/L111.m3u8",
           "kid": "",
           "key": ""
         }
@@ -813,7 +423,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.44/hls/Y999AA.m3u8",
           "kid": "",
           "key": ""
         }
@@ -835,7 +445,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.50/hls/J222A.m3u8",
           "kid": "",
           "key": ""
         }
@@ -857,7 +467,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.55/hls/L111A.m3u8",
           "kid": "",
           "key": ""
         }
@@ -901,7 +511,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.50/hls/J222AA.m3u8",
           "kid": "",
           "key": ""
         }
@@ -923,7 +533,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "stream_url": "http://193.47.62.41/hls/DHHHAA.m3u8",
           "kid": "",
           "key": ""
         }
@@ -945,7 +555,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=d526803ac3d9db74f15de32aadd5495df2ad5fa5-fd-1798554630-1798500630",
+          "stream_url": "https://khala.futvivosk.com:443/espn/mono.m3u8?token=b194a059808379f5260ba34bfbbf298d042c3c86-cc-1798584305-1798566305",
           "kid": "",
           "key": ""
         }
@@ -967,7 +577,29 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=1d52585e54ca3ef21996b33c0160564623fbb1e8-a0-1798554625-1798500625",
+          "stream_url": "http://193.47.62.55/hls/L111AA.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Finland U20 vs USA U20",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "World Junior Ice Hockey Championships",
+        "teamA": "Finland U20",
+        "teamB": "USA U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6391/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/39515/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "http://193.47.62.41/hls/K555AA.m3u8",
           "kid": "",
           "key": ""
         }
@@ -989,7 +621,57 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=5f13d12cbf9395c2c937ad03e2cdb6a5bd70006f-9a-1798554647-1798500647",
+          "stream_url": "http://193.47.62.41/hls/K555AAA.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Clemson Tigers vs Oklahoma State Cowboys",
+      "Category": "American football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NCAA Division FBS",
+        "teamA": "Clemson Tigers",
+        "teamB": "Oklahoma State Cowboys",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4308/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4281/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "ESPN DEPORTES AQ",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
+          "key": "a4fa4d7cb0525057990cd5a34802b0e7"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Norway U20 vs Canada U20",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "World Junior Ice Hockey Championships",
+        "teamA": "Norway U20",
+        "teamB": "Canada U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43406/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/39511/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
           "kid": "",
           "key": ""
         }
@@ -1054,6 +736,182 @@
       ]
     },
     {
+      "event_name": "Charlotte Hornets vs Orlando Magic",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Charlotte Hornets",
+        "teamB": "Orlando Magic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=d6bf35d97d1de8ae910c24c555f04c261bac5741-c7-1798594206-1798540206",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Atlanta Hawks vs Chicago Bulls",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Atlanta Hawks",
+        "teamB": "Chicago Bulls",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=fd0894908799508be456202f93c71f447a94cd13-d8-1798594205-1798540205",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Indiana Pacers vs Los Angeles Clippers",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Indiana Pacers",
+        "teamB": "Los Angeles Clippers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=bbc477dca8af2fd6857661673569ab775e1a481f-b4-1798594206-1798540206",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "New York Rangers vs Detroit Red Wings",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NHL",
+        "teamA": "New York Rangers",
+        "teamB": "Detroit Red Wings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3701/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3685/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Montréal Canadiens vs Columbus Blue Jackets",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NHL",
+        "teamA": "Montréal Canadiens",
+        "teamB": "Columbus Blue Jackets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3690/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3683/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Pittsburgh Penguins vs Carolina Hurricanes",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NHL",
+        "teamA": "Pittsburgh Penguins",
+        "teamB": "Carolina Hurricanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3680/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Tampa Bay Lightning vs Nashville Predators",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NHL",
+        "teamA": "Tampa Bay Lightning",
+        "teamB": "Nashville Predators",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3694/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3705/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Ottawa Senators vs Dallas Stars",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NHL",
+        "teamA": "Ottawa Senators",
+        "teamB": "Dallas Stars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3700/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3684/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "WWE NXT LIVE",
       "Category": "WWE",
       "status": "UPCOMING",
@@ -1094,6 +952,320 @@
       ]
     },
     {
+      "event_name": "Oklahoma City Thunder vs Milwaukee Bucks",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Oklahoma City Thunder",
+        "teamB": "Milwaukee Bucks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=8b43cf6d01898235421923c5f5d7b510073380ab-49-1798594209-1798540209",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Memphis Grizzlies vs San Antonio Spurs",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Memphis Grizzlies",
+        "teamB": "San Antonio Spurs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=ad2bb93ec151f8698ea4d525702f18df0f090f54-c2-1798594209-1798540209",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Dallas Mavericks vs Miami Heat",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Dallas Mavericks",
+        "teamB": "Miami Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=d74f577e88f7d6a721ed6e837bd0999f4ab48345-8f-1798594208-1798540208",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Chicago Blackhawks vs Vegas Golden Knights",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NHL",
+        "teamA": "Chicago Blackhawks",
+        "teamB": "Vegas Golden Knights",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3681/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/257523/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Calgary Flames vs San Jose Sharks",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NHL",
+        "teamA": "Calgary Flames",
+        "teamB": "San Jose Sharks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3679/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3696/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Sweden U20 vs Germany U20",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "World Junior Ice Hockey Championships",
+        "teamA": "Sweden U20",
+        "teamB": "Germany U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39512/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43405/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Oregon Ducks vs Houston Cougars",
+      "Category": "American football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NCAA Division FBS",
+        "teamA": "Oregon Ducks",
+        "teamB": "Houston Cougars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47372/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/61358/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "ESPN DEPORTES AQ",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "kid": "65cb9621899ef1b3815e01f9d441aa9f",
+          "key": "a4fa4d7cb0525057990cd5a34802b0e7"
+        },
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Utah Mammoth vs New Jersey Devils",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NHL",
+        "teamA": "Utah Mammoth",
+        "teamB": "New Jersey Devils",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/530472/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3704/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Colorado Avalanche vs St. Louis Blues",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NHL",
+        "teamA": "Colorado Avalanche",
+        "teamB": "St. Louis Blues",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3682/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3695/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Seattle Kraken vs Philadelphia Flyers",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NHL",
+        "teamA": "Seattle Kraken",
+        "teamB": "Philadelphia Flyers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/381707/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3699/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Portland Trail Blazers vs Brooklyn Nets",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Portland Trail Blazers",
+        "teamB": "Brooklyn Nets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=ca255935c930a75c6ae09b04f9ccdcacc288d834-62-1798594210-1798540210",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Sacramento Kings vs Philadelphia 76ers",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Sacramento Kings",
+        "teamB": "Philadelphia 76ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=a36ffd9e052672c73e5364e023d9e6d0543711c8-53-1798594211-1798540211",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Anaheim Ducks vs Toronto Maple Leafs",
+      "Category": "Hockey",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NHL",
+        "teamA": "Anaheim Ducks",
+        "teamB": "Toronto Maple Leafs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3675/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Los Angeles Lakers vs Houston Rockets",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Los Angeles Lakers",
+        "teamB": "Houston Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=77cfca43f0f0ca160f9fc56b116ae2d25e58c061-f9-1798594213-1798540213",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "YEREVAN vs ARMENIA",
       "Category": "Mixed Martial Arts",
       "status": "UPCOMING",
@@ -1116,6 +1288,92 @@
       ]
     },
     {
+      "event_name": "Perth Scorchers vs Sydney Thunder",
+      "Category": "Cricket",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Big Bash League",
+        "teamA": "Perth Scorchers",
+        "teamB": "Sydney Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251283_53175_SCO_THU_fc-web_1797426126336.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd",
+          "kid": "a85d1a7bb6b75160ad13ac3563626126",
+          "key": "f4d312522f59ee0d1dc6a603665bec7b"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd",
+          "kid": "a85d1a7bb6b75160ad13ac3563626126",
+          "key": "f4d312522f59ee0d1dc6a603665bec7b"
+        },
+        {
+          "channel_name": "EUROSPORT EN AQ",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SandBrix - HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/IBBB.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Brisbane Roar vs Perth Glory",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "A-League Men",
+        "teamA": "Brisbane Roar",
+        "teamB": "Perth Glory",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5968/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2945/image",
+        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249885_53101_BRB_PG_fc-Web_1792223292512.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "SM IPTV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "Newcastle United vs Nottingham Forest",
       "Category": "Football",
       "status": "UPCOMING",
@@ -1131,7 +1389,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=4d5838c5543708bb26f4546189818d333bf17950-e2-1798554634-1798500634",
+          "stream_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=50b002088dd94c04b4f2143e8cbb67346dafa61b-33-1798594235-1798540235",
           "kid": "",
           "key": ""
         }
@@ -1153,7 +1411,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=2f51cae2613a0d9663c52da3c29615e73ed72480-0b-1798554636-1798500636",
+          "stream_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=1a39851656535c801f13b5642e2b12f37edd6295-a6-1798594238-1798540238",
           "kid": "",
           "key": ""
         }
@@ -1175,7 +1433,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=6052344a3a9d4d163c2647d54f72db2d78536e10-5d-1798554638-1798500638",
+          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=98ef84b5aed96110de62c8701575d67b8891874d-27-1798594240-1798540240",
           "kid": "",
           "key": ""
         }
@@ -1197,7 +1455,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=31a2c0c0368a27f62ee99e2be1ddd94a14410473-60-1798554637-1798500637",
+          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=ce0410e69bda1615f7c12341a0ec0a227997985a-fa-1798594240-1798540240",
           "kid": "",
           "key": ""
         }
@@ -1219,7 +1477,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney5/index.m3u8?token=2b74bb97a8e12e5529826829fcc9cb38002217b6-8b-1798554640-1798500640",
+          "stream_url": "https://khala.futvivosk.com/global/disney5/index.m3u8?token=3887354c33fd6c2008b7fb9416913038c60eade9-8a-1798594242-1798540242",
           "kid": "",
           "key": ""
         }
@@ -1241,7 +1499,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney7/index.m3u8?token=aecd3233e6f7c75a696f82ba8430f7f96c0ff559-9f-1798554644-1798500644",
+          "stream_url": "https://khala.futvivosk.com/global/disney7/index.m3u8?token=aa96fb3c8f392a00322de9d014ee4fe4bf9011a0-bb-1798594246-1798540246",
           "kid": "",
           "key": ""
         }
@@ -1263,7 +1521,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney6/index.m3u8?token=ee1a2d8be6fa33d90e570a642270c48329c8ad31-07-1798554640-1798500640",
+          "stream_url": "https://khala.futvivosk.com/global/disney6/index.m3u8?token=74b42677bb3c27f3016008e6d767d3da116a8a39-7c-1798594243-1798540243",
           "kid": "",
           "key": ""
         }
@@ -1520,6 +1778,76 @@
       ]
     },
     {
+      "event_name": "South Africa vs England",
+      "Category": "Cricket",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Basil D'Oliveira Trophy",
+        "teamA": "South Africa",
+        "teamB": "England",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+        "logo": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
+          "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
+          "key": "ef8a6564b358704c6f79fd2c3f97de8e"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "TAPMAD AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
+          "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
+          "key": "ef8a6564b358704c6f79fd2c3f97de8e"
+        },
+        {
+          "channel_name": "EUROSPORT EN AQ",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "A SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/55666.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "India vs Zimbabwe",
       "Category": "Cricket",
       "status": "UPCOMING",
@@ -1535,7 +1863,7 @@
       "streams": [
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=9864ea6fdcf293a869477e4c62dd56e87bf23d4f-ea-1798554608-1798500608",
+          "stream_url": "http://193.47.62.44/hls/55666.m3u8",
           "kid": "",
           "key": ""
         }
@@ -1920,72 +2248,6 @@
         {
           "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.50/hls/LOLOLOLOLO.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "City Club vs Dhaka Wanderers Club",
-      "Category": "Football",
-      "status": "live",
-      "start_time": "2026-12-29 20:30:00",
-      "eventInfo": {
-        "eventName": "MATCHDAY 10 - Federation Cup 2026/27",
-        "teamA": "City Club",
-        "teamB": "Dhaka Wanderers Club",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449332540x302.jpg"
-      },
-      "streams": [
-        {
-          "channel_name": "Tapmad HD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Bangladesh Police FC vs Arambagh Krira Shangha",
-      "Category": "Football",
-      "status": "live",
-      "start_time": "2026-12-29 20:30:00",
-      "eventInfo": {
-        "eventName": "MATCHDAY 10 - Federation Cup 2026/27",
-        "teamA": "Bangladesh Police FC",
-        "teamB": "Arambagh Krira Shangha",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449266540x302.jpg"
-      },
-      "streams": [
-        {
-          "channel_name": "Tapmad HD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Bashundhara Kings vs PWD Sports Club",
-      "Category": "Football",
-      "status": "live",
-      "start_time": "2026-12-29 20:30:00",
-      "eventInfo": {
-        "eventName": "MATCHDAY 10 - Federation Cup 2026/27",
-        "teamA": "Bashundhara Kings",
-        "teamB": "PWD Sports Club",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449187540x302.jpg"
-      },
-      "streams": [
-        {
-          "channel_name": "Tapmad HD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
           "kid": "",
           "key": ""
         }
