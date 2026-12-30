@@ -1,49 +1,27 @@
 {
   "name": "AryanStreams Master Sports Feed",
   "owner": "AryanStreams Global",
-  "last_update_time": "5:05:10 AM 30/12/2026",
-  "total_matches": 2,
-  "live_match": 2,
+  "last_update_time": "1:01:43 PM 30/12/2026",
+  "total_matches": 1,
+  "live_match": 1,
   "matches": [
     {
-      "event_name": "Northern Brave vs Central Stags",
-      "Category": "Cricket",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "Men's Super Smash 2026/27",
-        "teamA": "Northern Brave",
-        "teamB": "Central Stags",
-        "teamAFlag": "",
-        "teamBFlag": "",
-        "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg"
-      },
-      "streams": [
-        {
-          "channel_name": "Sony Sports Ten 5 (ENG)",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798649736~acl=/*~id=67639817091021951649710186654732~hmac=bc9ff80c5884ea1ed3007dea5f90d88f25deef3ca44873f358fbba8ab709cdd4",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Australia vs New Zealand",
+      "event_name": "Qualifer Leg - Mechelen (BEL)",
       "Category": "Football",
       "status": "live",
-      "start_time": "2026-12-26 11:30:00",
+      "start_time": "2026-12-31 01:45:00",
       "eventInfo": {
-        "eventName": "3rd Test - New Zealand Tour of Australia 2026/27",
-        "teamA": "Australia",
-        "teamB": "New Zealand",
+        "eventName": "Race - Longines FEI Jumping World Cup 2026",
+        "teamA": "Qualifer Leg - Mechelen (BEL)",
+        "teamB": "",
         "teamAFlag": "",
         "teamBFlag": "",
-        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797932012540x302.jpg"
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798102981540x302.jpg"
       },
       "streams": [
         {
           "channel_name": "Tapmad HD",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "stream_url": "https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8",
           "kid": "",
           "key": ""
         }
