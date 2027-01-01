@@ -1,79 +1,109 @@
 {
   "name": "AryanStreams Master Sports Feed",
   "owner": "AryanStreams Global",
-  "last_update_time": "3:06:47 AM 01/01/2027",
-  "total_matches": 48,
-  "live_match": 7,
+  "last_update_time": "11:39:22 AM 01/01/2027",
+  "total_matches": 90,
+  "live_match": 5,
   "matches": [
     {
-      "event_name": "Auckland vs Adelaide United",
-      "Category": "Football",
+      "event_name": "D3 T20",
+      "Category": "Cricket",
       "status": "live",
       "start_time": "",
       "eventInfo": {
-        "eventName": "A-League Men",
-        "teamA": "Auckland",
-        "teamB": "Adelaide United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/800224/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS 1",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "kid": "69a5aa835a061ce64a630d1046727e40",
-          "key": "d02feac8a999bd06bf4059bf33411749"
-        }
-      ]
-    },
-    {
-      "event_name": "Bengals vs Raven",
-      "Category": "American football",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NFL",
-        "teamA": "Bengals",
-        "teamB": "Ravens",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
+        "eventName": "D3 T20 Trophy",
+        "teamA": "D3 T20",
+        "teamB": "D3 T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",
         "logo": ""
       },
       "streams": [
         {
-          "channel_name": "TSN 1 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "kid": "14eeabf30c14b7fbf3008c03099ce011",
-          "key": "17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN 4 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "kid": "abc5b2883121012850ebda05b528c5ec",
-          "key": "e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "channel_name": "TSN 5 FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "kid": "385ceb9714b75e0cef61254f80b31002",
-          "key": "18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "SKY TOP EVENT DE",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "kid": "368bd4ebe301406897324bc777650411",
-          "key": "69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "channel_name": "5Sport LIVE",
-          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
+          "channel_name": "T SPORTS HD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
           "kid": "",
           "key": ""
         },
         {
-          "channel_name": "NFL FHD",
-          "stream_url": "http://193.47.62.55/hls/NNNN.m3u8",
+          "channel_name": "T SPORTS SD",
+          "stream_url": "http://80.97.161.64/r/d3/master.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "HEA vs HUR",
+      "Category": "Cricket",
+      "status": "live",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Big Bash League",
+        "teamA": "HEA",
+        "teamB": "HUR",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd",
+          "kid": "8b54f8d471bb91db806cba9e6605fb57",
+          "key": "9e23e4c5909d2b90a1426e984cd4e7fc"
+        },
+        {
+          "channel_name": "FOX CRICKET FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+          "kid": "3fde22d2acee6652aa6db76827cb9754",
+          "key": "820fe0ab0e825c9478fc783caee46f3e"
+        },
+        {
+          "channel_name": "FANCODE2 FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "kid": "59410808ba6e9198106152d447b84b3b",
+          "key": "06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd",
+          "kid": "8b54f8d471bb91db806cba9e6605fb57",
+          "key": "9e23e4c5909d2b90a1426e984cd4e7fc"
+        },
+        {
+          "channel_name": "SKY CRICKET FHD",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "TAPMAD FHD",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "EUROSPORT HD",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "kid": "",
+          "key": ""
+        },
+        {
+          "channel_name": "SD SERVER",
+          "stream_url": "http://193.47.62.50/hls/SSSSAA.m3u8",
           "kid": "",
           "key": ""
         }
@@ -114,132 +144,24 @@
       ]
     },
     {
-      "event_name": "Missouri vs Baylor",
-      "Category": "American football",
+      "event_name": "One Friday Fights vs One Friday Fight",
+      "Category": "Boxing",
       "status": "live",
       "start_time": "",
       "eventInfo": {
-        "eventName": "NCAA Division FBS",
-        "teamA": "Missouri",
-        "teamB": "Baylor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4314/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4359/image",
+        "eventName": "One Friday Fights",
+        "teamA": "One Friday Fights",
+        "teamB": "One Friday Fights",
+        "teamAFlag": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
+        "teamBFlag": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
         "logo": ""
       },
       "streams": [
         {
-          "channel_name": "CFB HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63802/load-playlist",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/J888.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Pelicans vs Laker",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Pelicans",
-        "teamB": "Lakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "NBA FHD",
-          "stream_url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.59/hls/OPPPAAA.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Suns vs Knick",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Suns",
-        "teamB": "Knicks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "NBA TV FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd",
-          "kid": "84077d18bcf234a42de3745be106a87f",
-          "key": "aee3069c062ec8ee6bfdd32985f287ef"
-        },
-        {
-          "channel_name": "NBA FHD",
-          "stream_url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "NBA FHD (2)",
-          "stream_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "5Sport FHD",
-          "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.41/hls/OPPPA.m3u8",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Thunder vs Heat",
-      "Category": "Basketball",
-      "status": "live",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "NBA",
-        "teamA": "Thunder",
-        "teamB": "Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "NBA FHD",
-          "stream_url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/master.m3u8",
-          "kid": "",
-          "key": ""
-        },
-        {
-          "channel_name": "SD SERVER",
-          "stream_url": "http://193.47.62.44/hls/OPPPAA.m3u8",
-          "kid": "",
-          "key": ""
+          "channel_name": "One Fight FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd",
+          "kid": "308006101c8fd0262c0f529319b9c127",
+          "key": "37683aadc75b1450efa82d62c647984d"
         }
       ]
     },
@@ -398,6 +320,28 @@
       ]
     },
     {
+      "event_name": "THU vs SCO",
+      "Category": "Cricket",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Big Bash League",
+        "teamA": "THU",
+        "teamB": "SCO",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "Abha vs Al-Fateh",
       "Category": "Football",
       "status": "UPCOMING",
@@ -420,6 +364,28 @@
       ]
     },
     {
+      "event_name": "Al Faisaly vs Al-Riyadh",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Saudi Pro League",
+        "teamA": "Al Faisaly",
+        "teamB": "Al-Riyadh",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56035/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168088/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "Al-Nassr vs Al-Hilal",
       "Category": "Football",
       "status": "UPCOMING",
@@ -430,6 +396,50 @@
         "teamB": "Al-Hilal",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Al-Qadsiah vs Al-Khaleej",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Saudi Pro League",
+        "teamA": "Al-Qadsiah",
+        "teamB": "Al-Khaleej",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/167228/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Arsenal vs Ipswich",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Arsenal",
+        "teamB": "Ipswich",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
         "logo": ""
       },
       "streams": [
@@ -496,6 +506,94 @@
         "teamB": "Doncaster",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/67/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/84/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Bournemouth vs Aston Villa",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Bournemouth",
+        "teamB": "Aston Villa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/40/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Brentford vs Crystal Palace",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Brentford",
+        "teamB": "Crystal Palace",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/50/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Brest vs Marseille",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Ligue 1",
+        "teamA": "Brest",
+        "teamB": "Marseille",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1715/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798527836540x302.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Brighton vs Man Utd",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Brighton",
+        "teamB": "Man Utd",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/30/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
         "logo": ""
       },
       "streams": [
@@ -618,6 +716,182 @@
       ]
     },
     {
+      "event_name": "Diriyah vs Al-Shabab",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Saudi Pro League",
+        "teamA": "Diriyah",
+        "teamB": "Al-Shabab",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/853574/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34313/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Eibar vs Real Sociedad B",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "LaLiga 2",
+        "teamA": "Eibar",
+        "teamB": "Real Sociedad B",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24360/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Espanyol vs Barcelona",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "LaLiga",
+        "teamA": "Espanyol",
+        "teamB": "Barcelona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2814/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Fiorentina vs Lazio",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Serie A",
+        "teamA": "Fiorentina",
+        "teamB": "Lazio",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2693/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Forest vs Fulham",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Forest",
+        "teamB": "Fulham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/14/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Girona vs Sabadell",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "LaLiga 2",
+        "teamA": "Girona",
+        "teamB": "Sabadell",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24335/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Granada vs Almería",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "LaLiga 2",
+        "teamA": "Granada",
+        "teamB": "Almería",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/33779/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2858/image",
+        "logo": "https://images.fancode.com/aig/match/v1797164445598/4251640_CASACARDS_APP.png"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Inter vs Sassuolo",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Serie A",
+        "teamA": "Inter",
+        "teamB": "Sassuolo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2793/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "ISL",
       "Category": "Football",
       "status": "UPCOMING",
@@ -680,6 +954,28 @@
       ]
     },
     {
+      "event_name": "Levante vs Valencia",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "LaLiga",
+        "teamA": "Levante",
+        "teamB": "Valencia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2849/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2828/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "Leyton Orient vs Oxford Utd",
       "Category": "Football",
       "status": "UPCOMING",
@@ -691,6 +987,72 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/83/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/95/image",
         "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Liverpool vs Coventry",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Liverpool",
+        "teamB": "Coventry",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Lorient vs Auxerre",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Ligue 1",
+        "teamA": "Lorient",
+        "teamB": "Auxerre",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1656/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image",
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528734540x302.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Melbourne Victory vs Perth Glory",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "A-League Men",
+        "teamA": "Melbourne Victory",
+        "teamB": "Perth Glory",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5970/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2945/image",
+        "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249891_53101_MLV_PG_fc-Web_1792223292266.jpg"
       },
       "streams": [
         {
@@ -734,6 +1096,50 @@
         "teamB": "Wolves",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Monaco vs Nice",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Ligue 1",
+        "teamA": "Monaco",
+        "teamB": "Nice",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1653/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1661/image",
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798530832540x302.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Monza vs Milan",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Serie A",
+        "teamA": "Monza",
+        "teamB": "Milan",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2729/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2692/image",
         "logo": ""
       },
       "streams": [
@@ -790,6 +1196,28 @@
       ]
     },
     {
+      "event_name": "Rayo Vallecano vs Atlético Madrid",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "LaLiga",
+        "teamA": "Rayo Vallecano",
+        "teamB": "Atlético Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2818/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "Reading vs MK Don",
       "Category": "Football",
       "status": "UPCOMING",
@@ -812,6 +1240,50 @@
       ]
     },
     {
+      "event_name": "Real Sociedad vs Osasuna",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "LaLiga",
+        "teamA": "Real Sociedad",
+        "teamB": "Osasuna",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2824/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Roma vs Frosinone",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Serie A",
+        "teamA": "Roma",
+        "teamB": "Frosinone",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2702/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2801/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "Southampton vs Cardiff",
       "Category": "Football",
       "status": "UPCOMING",
@@ -822,6 +1294,28 @@
         "teamB": "Cardiff",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Sunderland vs Hull",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Premier League",
+        "teamA": "Sunderland",
+        "teamB": "Hull",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
         "logo": ""
       },
       "streams": [
@@ -867,6 +1361,94 @@
         "teamAFlag": "https://img.sofascore.com/api/v1/team/5971/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/5968/image",
         "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249890_53101_SYD_BRB_fc-Web_1792223292716.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Torino vs Venezia",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Serie A",
+        "teamA": "Torino",
+        "teamB": "Venezia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2696/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2688/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Toulouse vs Anger",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Ligue 1",
+        "teamA": "Toulouse",
+        "teamB": "Angers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1681/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1684/image",
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798530711540x302.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Troyes vs Renne",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "Ligue 1",
+        "teamA": "Troyes",
+        "teamB": "Rennes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1652/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1658/image",
+        "logo": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528446540x302.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Valladolid vs Burgo",
+      "Category": "Football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "LaLiga 2",
+        "teamA": "Valladolid",
+        "teamB": "Burgos",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2831/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
+        "logo": ""
       },
       "streams": [
         {
@@ -932,28 +1514,6 @@
         "teamB": "Stoke",
         "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
         "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
-        "logo": ""
-      },
-      "streams": [
-        {
-          "channel_name": "Link 1",
-          "stream_url": "https://no.link",
-          "kid": "",
-          "key": ""
-        }
-      ]
-    },
-    {
-      "event_name": "Western Sydney vs Macarthur",
-      "Category": "Football",
-      "status": "UPCOMING",
-      "start_time": "",
-      "eventInfo": {
-        "eventName": "A-League Men",
-        "teamA": "Western Sydney",
-        "teamB": "Macarthur",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/72926/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
         "logo": ""
       },
       "streams": [
@@ -1082,6 +1642,50 @@
       ]
     },
     {
+      "event_name": "Bucks vs 76er",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Bucks",
+        "teamB": "76ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Chargers vs Chief",
+      "Category": "American football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NFL",
+        "teamA": "Chargers",
+        "teamB": "Chiefs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4422/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "Formula 1 Grand Prix",
       "Category": "Motorsport",
       "status": "UPCOMING",
@@ -1158,6 +1762,116 @@
       ]
     },
     {
+      "event_name": "Georgia Bulldogs vs BYU",
+      "Category": "American football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NCAA Division FBS",
+        "teamA": "Georgia Bulldogs",
+        "teamB": "BYU",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47358/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4330/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Jaguars vs Commander",
+      "Category": "American football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NFL",
+        "teamA": "Jaguars",
+        "teamB": "Commanders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Jazz vs Celtic",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Jazz",
+        "teamB": "Celtics",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Louisiana Tech vs Memphi",
+      "Category": "American football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NCAA Division FBS",
+        "teamA": "Louisiana Tech",
+        "teamB": "Memphis",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4304/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4319/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "LSU Tigers vs Iowa State",
+      "Category": "American football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NCAA Division FBS",
+        "teamA": "LSU Tigers",
+        "teamB": "Iowa State",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4284/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4374/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
       "event_name": "MotoGP World Championship",
       "Category": "Motorsport",
       "status": "UPCOMING",
@@ -1216,24 +1930,112 @@
       ]
     },
     {
-      "event_name": "One Friday Fights vs One Friday Fight",
-      "Category": "Boxing",
+      "event_name": "North Dakota State vs Ohio",
+      "Category": "American football",
       "status": "UPCOMING",
       "start_time": "",
       "eventInfo": {
-        "eventName": "One Friday Fights",
-        "teamA": "One Friday Fights",
-        "teamB": "One Friday Fights",
-        "teamAFlag": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
-        "teamBFlag": "https://i.ibb.co/qfjhxpT/20260313-084834.png",
+        "eventName": "NCAA Division FBS",
+        "teamA": "North Dakota State",
+        "teamB": "Ohio",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/347100/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4350/image",
         "logo": ""
       },
       "streams": [
         {
-          "channel_name": "One Fight FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd",
-          "kid": "308006101c8fd0262c0f529319b9c127",
-          "key": "37683aadc75b1450efa82d62c647984d"
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Notre Dame vs Iowa",
+      "Category": "American football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NCAA Division FBS",
+        "teamA": "Notre Dame",
+        "teamB": "Iowa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4372/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Pistons vs Magic",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Pistons",
+        "teamB": "Magic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Raptors vs Clipper",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Raptors",
+        "teamB": "Clippers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Rockets vs Maverick",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Rockets",
+        "teamB": "Mavericks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
         }
       ]
     },
@@ -1266,6 +2068,94 @@
         {
           "channel_name": "SD SERVER",
           "stream_url": "http://193.47.62.44/hls/kyyyA.m3u8",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "W. Knicks vs Osceola Magic",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA G League",
+        "teamA": "W. Knicks",
+        "teamB": "Osceola Magic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/186344/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/270117/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Wake Forest vs Texa",
+      "Category": "American football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NCAA Division FBS",
+        "teamA": "Wake Forest",
+        "teamB": "Texas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4327/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4332/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Wisconsin vs Oklahoma",
+      "Category": "American football",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NCAA Division FBS",
+        "teamA": "Wisconsin",
+        "teamB": "Oklahoma",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4301/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/47360/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
+          "kid": "",
+          "key": ""
+        }
+      ]
+    },
+    {
+      "event_name": "Wizards vs Spur",
+      "Category": "Basketball",
+      "status": "UPCOMING",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "NBA",
+        "teamA": "Wizards",
+        "teamB": "Spurs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "logo": ""
+      },
+      "streams": [
+        {
+          "channel_name": "Link 1",
+          "stream_url": "https://no.link",
           "kid": "",
           "key": ""
         }
@@ -1436,6 +2326,28 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd",
           "kid": "a49085f8da5e65af1efff0edac830b1f",
           "key": "4659bc58a85c062e3fe0c039a446fe47"
+        }
+      ]
+    },
+    {
+      "event_name": "Day 1",
+      "Category": "Tennis",
+      "status": "live",
+      "start_time": "",
+      "eventInfo": {
+        "eventName": "United Cup 2027",
+        "teamA": "Day 1",
+        "teamB": "",
+        "teamAFlag": "",
+        "teamBFlag": "",
+        "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg"
+      },
+      "streams": [
+        {
+          "channel_name": "Sony Sports Ten 5 (ENG)",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798844063~acl=/*~id=59648874999718739794422528194723~hmac=f4901d37a5d4e0d1ba3caaf792b2c99f4de0e444e8350e19a58d4d02c7ac53ba",
+          "kid": "",
+          "key": ""
         }
       ]
     }
